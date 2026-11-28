@@ -981,6 +981,81 @@
           }
         },
         {
+          "id": "xc-93e391285d",
+          "name": "PSG vs Lorient | 02:45 29/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-93e391285d",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-93e391285d",
+                  "name": "PSG vs Lorient",
+                  "streams": [
+                    {
+                      "id": "st-93e391285d",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "PSG",
+            "team_b": "Lorient",
+            "logo_a": "https://apiv3.apifootball.com/badges/100_psg.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3814_lorient.jpg",
+            "time": "02:45",
+            "date": "29/11",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/90282_ce70bcb1_20261128.png?v=ce70bcb1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-a8bb1c3671",
           "name": "Real Madrid vs Alaves | 03:00 29/11",
           "type": "single",
