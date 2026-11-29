@@ -7,345 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-6e3c5f7ec1",
-          "name": "Brighton vs Newcastle | 21:05 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6e3c5f7ec1",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-6e3c5f7ec1",
-                  "name": "Brighton vs Newcastle",
-                  "streams": [
-                    {
-                      "id": "st-6e3c5f7ec1",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Brighton",
-            "team_b": "Newcastle",
-            "logo_a": "https://apiv3.apifootball.com/badges/3079_brighton--hove-albion.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3100_newcastle-united.jpg",
-            "time": "21:05",
-            "date": "29/11",
-            "blv": "BLV Khô Cá",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/90900_fcc949f1_20261129.png?v=fcc949f1",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-bd8e7950d8",
-          "name": "Crystal Palace vs Hull | 21:05 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-bd8e7950d8",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-bd8e7950d8",
-                  "name": "Crystal Palace vs Hull",
-                  "streams": [
-                    {
-                      "id": "st-bd8e7950d8",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Crystal Palace",
-            "team_b": "Hull",
-            "logo_a": "https://apiv3.apifootball.com/badges/3429_crystal-palace.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3119_hull-city.jpg",
-            "time": "21:05",
-            "date": "29/11",
-            "blv": "BLV Xôi Gấc",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 1,
-            "away_score": 3
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/90901_0d6c3325_20261129.png?v=0d6c3325",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-9e3c325bca",
-          "name": "Fulham vs Bournemouth | 21:05 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-9e3c325bca",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-9e3c325bca",
-                  "name": "Fulham vs Bournemouth",
-                  "streams": [
-                    {
-                      "id": "st-9e3c325bca",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Fulham",
-            "team_b": "Bournemouth",
-            "logo_a": "https://apiv3.apifootball.com/badges/3085_fulham.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3071_afc-bournemouth.jpg",
-            "time": "21:05",
-            "date": "29/11",
-            "blv": "BLV Khô Cóc",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 1,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/90902_00f47c49_20261129.png?v=00f47c49",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-985aa1446e",
-          "name": "Sunderland vs Tottenham | 21:05 29/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-985aa1446e",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-985aa1446e",
-                  "name": "Sunderland vs Tottenham",
-                  "streams": [
-                    {
-                      "id": "st-985aa1446e",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-88fe1a05f9",
-                          "name": "BLV Khô Mật 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-d2d164212f",
-                          "name": "BLV Khô Mật 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub13.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Sunderland",
-            "team_b": "Tottenham",
-            "logo_a": "https://apiv3.apifootball.com/badges/3111_sunderland.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/164_tottenham-hotspur.jpg",
-            "time": "21:05",
-            "date": "29/11",
-            "blv": "BLV Khô Mật",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/90903_cec97d7a_20261129.png?v=cec97d7a",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-7e4cd6c3da",
           "name": "Dep. A Coruna vs Barcelona | 22:15 29/11",
@@ -429,10 +95,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -515,9 +181,9 @@
             "time": "23:30",
             "date": "29/11",
             "blv": "BLV Khô Cóc, BLV Khô Cá, Lương Khô Fan Liver",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -1182,8 +848,8 @@
           }
         },
         {
-          "id": "xc-e39b8c7e0d",
-          "name": "Shakhtar Donetsk vs Bukovyna | 23:00 30/11",
+          "id": "xc-5c201573f2",
+          "name": "Croatia U17 vs Uruguay U17 | 19:30 30/11",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1197,15 +863,199 @@
           ],
           "sources": [
             {
-              "id": "src-e39b8c7e0d",
+              "id": "src-5c201573f2",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-e39b8c7e0d",
-                  "name": "Shakhtar Donetsk vs Bukovyna",
+                  "id": "ct-5c201573f2",
+                  "name": "Croatia U17 vs Uruguay U17",
                   "streams": [
                     {
-                      "id": "st-e39b8c7e0d",
+                      "id": "st-5c201573f2",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-88fe1a05f9",
+                          "name": "BLV Khô Mật 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-d2d164212f",
+                          "name": "BLV Khô Mật 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub13.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Croatia U17",
+            "team_b": "Uruguay U17",
+            "logo_a": "https://apiv3.apifootball.com/badges/23754_croatia-u17.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/24732_uruguay-u17.jpg",
+            "time": "19:30",
+            "date": "30/11",
+            "blv": "BLV Khô Mật",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91845_b0a84b6d_20261129.png?v=b0a84b6d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-6fb4778acf",
+          "name": "Mexico U17 vs Argentina U17 | 22:00 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6fb4778acf",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-6fb4778acf",
+                  "name": "Mexico U17 vs Argentina U17",
+                  "streams": [
+                    {
+                      "id": "st-6fb4778acf",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-88fe1a05f9",
+                          "name": "BLV Khô Mật 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-d2d164212f",
+                          "name": "BLV Khô Mật 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub13.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Mexico U17",
+            "team_b": "Argentina U17",
+            "logo_a": "https://apiv3.apifootball.com/badges/8911_mexico-u17.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8921_argentina-u17.jpg",
+            "time": "22:00",
+            "date": "30/11",
+            "blv": "BLV Khô Mật",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91850_73d934d3_20261129.png?v=73d934d3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-5aef23e5aa",
+          "name": "Spain U17 vs Uzbekistan U17 | 22:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5aef23e5aa",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-5aef23e5aa",
+                  "name": "Spain U17 vs Uzbekistan U17",
+                  "streams": [
+                    {
+                      "id": "st-5aef23e5aa",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
@@ -1233,12 +1083,12 @@
             }
           ],
           "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Shakhtar Donetsk",
-            "team_b": "Bukovyna",
-            "logo_a": "https://apiv3.apifootball.com/badges/78_shakhtar-donetsk.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/7816_bukovyna.jpg",
-            "time": "23:00",
+            "league": "FIFA U17 World Cup",
+            "team_a": "Spain U17",
+            "team_b": "Uzbekistan U17",
+            "logo_a": "https://apiv3.apifootball.com/badges/23131_spain-u17.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/24179_uzbekistan-u17.jpg",
+            "time": "22:30",
             "date": "30/11",
             "blv": "BLV Khô Cá",
             "is_live": false,
@@ -1251,7 +1101,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91354_115babb6_20261129.png?v=115babb6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91852_b39189f8_20261129.png?v=b39189f8",
             "width": 1600,
             "height": 1200
           }
@@ -1344,6 +1194,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91357_8261b28c_20261129.png?v=8261b28c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-06f45ba2cd",
+          "name": "Besiktas vs Galatasaray | 01:00 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-06f45ba2cd",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-06f45ba2cd",
+                  "name": "Besiktas vs Galatasaray",
+                  "streams": [
+                    {
+                      "id": "st-06f45ba2cd",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Süper Lig",
+            "team_a": "Besiktas",
+            "team_b": "Galatasaray",
+            "logo_a": "https://apiv3.apifootball.com/badges/187_beikta.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/192_galatasaray.jpg",
+            "time": "01:00",
+            "date": "01/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91597_2f0ea7d2_20261129.png?v=2f0ea7d2",
             "width": 1600,
             "height": 1200
           }
