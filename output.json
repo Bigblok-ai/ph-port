@@ -1107,6 +1107,81 @@
           }
         },
         {
+          "id": "xc-7ee98f0f30",
+          "name": "Vitoria vs Santos | 02:00 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7ee98f0f30",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-7ee98f0f30",
+                  "name": "Vitoria vs Santos",
+                  "streams": [
+                    {
+                      "id": "st-7ee98f0f30",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Serie A",
+            "team_a": "Vitoria",
+            "team_b": "Santos",
+            "logo_a": "https://apiv3.apifootball.com/badges/1748_vitoria.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/566_santos.jpg",
+            "time": "02:00",
+            "date": "30/11",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91222_b90d49ef_20261129.png?v=b90d49ef",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-9a2269ce9a",
           "name": "Lyon vs Monaco | 02:45 30/11",
           "type": "single",
@@ -1269,6 +1344,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91278_ca55356c_20261129.png?v=ca55356c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-737ab7b1c1",
+          "name": "Cruz Azul vs Club Leon | 10:00 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-737ab7b1c1",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-737ab7b1c1",
+                  "name": "Cruz Azul vs Club Leon",
+                  "streams": [
+                    {
+                      "id": "st-737ab7b1c1",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga MX",
+            "team_a": "Cruz Azul",
+            "team_b": "Club Leon",
+            "logo_a": "https://apiv3.apifootball.com/badges/301_cruz-azul.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/303_leon.jpg",
+            "time": "10:00",
+            "date": "30/11",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91281_0b698e49_20261129.png?v=0b698e49",
             "width": 1600,
             "height": 1200
           }
