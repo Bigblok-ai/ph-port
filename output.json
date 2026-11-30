@@ -13,6 +13,81 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "xc-537537d7d3",
+          "name": "Italy U17 vs Tajikistan U17 | 19:30 30/11",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-537537d7d3",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-537537d7d3",
+                  "name": "Italy U17 vs Tajikistan U17",
+                  "streams": [
+                    {
+                      "id": "st-537537d7d3",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Italy U17",
+            "team_b": "Tajikistan U17",
+            "logo_a": "https://apiv3.apifootball.com/badges/8919_italy-u17.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8925_tajikistan-u17.jpg",
+            "time": "19:30",
+            "date": "30/11",
+            "blv": "BLV Khô Cóc",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91846_a16b4e7d_20261130.png?v=a16b4e7d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-5c201573f2",
           "name": "Croatia U17 vs Uruguay U17 | 19:30 30/11",
           "type": "single",
@@ -100,81 +175,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91845_b0a84b6d_20261130.png?v=b0a84b6d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-537537d7d3",
-          "name": "Italy U17 vs Tajikistan U17 | 19:30 30/11",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-537537d7d3",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-537537d7d3",
-                  "name": "Italy U17 vs Tajikistan U17",
-                  "streams": [
-                    {
-                      "id": "st-537537d7d3",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Italy U17",
-            "team_b": "Tajikistan U17",
-            "logo_a": "https://apiv3.apifootball.com/badges/8919_italy-u17.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/8925_tajikistan-u17.jpg",
-            "time": "19:30",
-            "date": "30/11",
-            "blv": "BLV Khô Cóc",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91846_a16b4e7d_20261130.png?v=a16b4e7d",
             "width": 1600,
             "height": 1200
           }
