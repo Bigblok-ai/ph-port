@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-48c4eab058",
-          "name": "Casa Pia vs Braga | 03:15 01/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-48c4eab058",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-48c4eab058",
-                  "name": "Casa Pia vs Braga",
-                  "streams": [
-                    {
-                      "id": "st-48c4eab058",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-982b8d1a7c",
-                          "name": "BLV Xôi Xoài",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_09982ecf49/index.m3u8?token=5VclvTpM2E-bfUL2cfww643kT_KZYDbKiUUT4C8ng8o&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Primeira Liga",
-            "team_a": "Casa Pia",
-            "team_b": "Braga",
-            "logo_a": "https://apiv3.apifootball.com/badges/6018_casa-pia.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/156_sporting-braga.jpg",
-            "time": "03:15",
-            "date": "01/12",
-            "blv": "BLV Xôi Xoài",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 1,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91620_3328a891_20261201.png?v=3328a891",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-b612ab69c1",
           "name": "Kashiwa Reysol vs Cong An Ha Noi | 17:00 01/12",
@@ -255,6 +180,81 @@
           }
         },
         {
+          "id": "xc-4a3475632f",
+          "name": "Vissel Kobe vs Newcastle Jets | 17:00 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4a3475632f",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-4a3475632f",
+                  "name": "Vissel Kobe vs Newcastle Jets",
+                  "streams": [
+                    {
+                      "id": "st-4a3475632f",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-982b8d1a7c",
+                          "name": "BLV Xôi Xoài",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_09982ecf49/index.m3u8?token=5VclvTpM2E-bfUL2cfww643kT_KZYDbKiUUT4C8ng8o&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "AFC Champions League Elite",
+            "team_a": "Vissel Kobe",
+            "team_b": "Newcastle Jets",
+            "logo_a": "https://apiv3.apifootball.com/badges/383_vissel-kobe.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/1056_newcastle-jets-fc.jpg",
+            "time": "17:00",
+            "date": "01/12",
+            "blv": "BLV Xôi Xoài",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91636_c7282424_20261201.png?v=c7282424",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-18ec4f4f00",
           "name": "Johor DT vs Daejeon | 19:15 01/12",
           "type": "single",
@@ -325,6 +325,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91664_d852a7c1_20261201.png?v=d852a7c1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-e5044574d8",
+          "name": "Australia U17 vs Senegal U17 | 19:30 01/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e5044574d8",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-e5044574d8",
+                  "name": "Australia U17 vs Senegal U17",
+                  "streams": [
+                    {
+                      "id": "st-e5044574d8",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-982b8d1a7c",
+                          "name": "BLV Xôi Xoài",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_09982ecf49/index.m3u8?token=5VclvTpM2E-bfUL2cfww643kT_KZYDbKiUUT4C8ng8o&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Australia U17",
+            "team_b": "Senegal U17",
+            "logo_a": "https://apiv3.apifootball.com/badges/8917_australia-u17.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8913_senegal-u17.jpg",
+            "time": "19:30",
+            "date": "01/12",
+            "blv": "BLV Xôi Xoài",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91853_67a6b863_20261201.png?v=67a6b863",
             "width": 1600,
             "height": 1200
           }
