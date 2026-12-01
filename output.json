@@ -7,11 +7,86 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "xc-a1339ad444",
+          "name": "Bayern Munich vs Hertha Berlin | 02:45 02/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a1339ad444",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-a1339ad444",
+                  "name": "Bayern Munich vs Hertha Berlin",
+                  "streams": [
+                    {
+                      "id": "st-a1339ad444",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "DFB Pokal",
+            "team_a": "Bayern Munich",
+            "team_b": "Hertha Berlin",
+            "logo_a": "https://apiv3.apifootball.com/badges/72_bayern-munchen.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/4268_hertha-bsc.jpg",
+            "time": "02:45",
+            "date": "02/12",
+            "blv": "BLV Khô Cóc",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91983_7089d83f_20261202.png?v=7089d83f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "xc-3eec664225",
           "name": "B. Monchengladbach vs Darmstadt | 02:45 02/12",
@@ -20,10 +95,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -89,9 +164,9 @@
             "time": "02:45",
             "date": "02/12",
             "blv": "BLV Xôi Gấc",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -105,8 +180,8 @@
           }
         },
         {
-          "id": "xc-a1339ad444",
-          "name": "Bayern Munich vs Hertha Berlin | 02:45 02/12",
+          "id": "xc-dccdec3073",
+          "name": "Inter vs Genoa | 03:00 02/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -120,23 +195,23 @@
           ],
           "sources": [
             {
-              "id": "src-a1339ad444",
+              "id": "src-dccdec3073",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-a1339ad444",
-                  "name": "Bayern Munich vs Hertha Berlin",
+                  "id": "ct-dccdec3073",
+                  "name": "Inter vs Genoa",
                   "streams": [
                     {
-                      "id": "st-a1339ad444",
+                      "id": "st-dccdec3073",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
+                          "id": "lnk-245e47f94f",
+                          "name": "Khầy Lương Khô",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -156,14 +231,14 @@
             }
           ],
           "org_metadata": {
-            "league": "DFB Pokal",
-            "team_a": "Bayern Munich",
-            "team_b": "Hertha Berlin",
-            "logo_a": "https://apiv3.apifootball.com/badges/72_bayern-munchen.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/4268_hertha-bsc.jpg",
-            "time": "02:45",
+            "league": "Coppa Italia",
+            "team_a": "Inter",
+            "team_b": "Genoa",
+            "logo_a": "https://apiv3.apifootball.com/badges/79_internazionale.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/4986_genoa.jpg",
+            "time": "03:00",
             "date": "02/12",
-            "blv": "BLV Khô Cóc",
+            "blv": "Khầy Lương Khô",
             "is_live": false,
             "cate_type": "football",
             "status": "scheduled",
@@ -174,7 +249,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91983_7089d83f_20261202.png?v=7089d83f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91987_7b4ac1ca_20261202.png?v=7b4ac1ca",
             "width": 1600,
             "height": 1200
           }
@@ -267,81 +342,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91986_8dd1a776_20261202.png?v=8dd1a776",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-dccdec3073",
-          "name": "Inter vs Genoa | 03:00 02/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-dccdec3073",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-dccdec3073",
-                  "name": "Inter vs Genoa",
-                  "streams": [
-                    {
-                      "id": "st-dccdec3073",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-245e47f94f",
-                          "name": "Khầy Lương Khô",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Coppa Italia",
-            "team_a": "Inter",
-            "team_b": "Genoa",
-            "logo_a": "https://apiv3.apifootball.com/badges/79_internazionale.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/4986_genoa.jpg",
-            "time": "03:00",
-            "date": "02/12",
-            "blv": "Khầy Lương Khô",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/91987_7b4ac1ca_20261202.png?v=7b4ac1ca",
             "width": 1600,
             "height": 1200
           }
