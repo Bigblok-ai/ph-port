@@ -7,7 +7,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -83,81 +83,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92729_9ed2f18e_20261204.png?v=9ed2f18e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-adc1e6da9a",
-          "name": "Juventus vs Sassuolo | 03:00 04/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-adc1e6da9a",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-adc1e6da9a",
-                  "name": "Juventus vs Sassuolo",
-                  "streams": [
-                    {
-                      "id": "st-adc1e6da9a",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-245e47f94f",
-                          "name": "Khầy Lương Khô",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Coppa Italia",
-            "team_a": "Juventus",
-            "team_b": "Sassuolo",
-            "logo_a": "https://apiv3.apifootball.com/badges/96_juventus-fc.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/4975_sassuolo.jpg",
-            "time": "03:00",
-            "date": "04/12",
-            "blv": "Khầy Lương Khô",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92730_6ddd4f19_20261204.png?v=6ddd4f19",
             "width": 1600,
             "height": 1200
           }
@@ -308,6 +233,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92770_0af3b7be_20261204.png?v=0af3b7be",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-e51e95052d",
+          "name": "Ho Chi Minh vs Nam Dinh | 18:00 04/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e51e95052d",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-e51e95052d",
+                  "name": "Ho Chi Minh vs Nam Dinh",
+                  "streams": [
+                    {
+                      "id": "st-e51e95052d",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-245e47f94f",
+                          "name": "Khầy Lương Khô",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V.League 1",
+            "team_a": "Ho Chi Minh",
+            "team_b": "Nam Dinh",
+            "logo_a": "https://apiv3.apifootball.com/badges/438_cong-an-h-chi-minh.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8060_nam-nh.jpg",
+            "time": "18:00",
+            "date": "04/12",
+            "blv": "Khầy Lương Khô",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92779_a65eb8c1_20261204.png?v=a65eb8c1",
             "width": 1600,
             "height": 1200
           }
@@ -942,6 +942,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93268_72aea75a_20261204.png?v=72aea75a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-c45a4a02fc",
+          "name": "Toulouse vs PSG | 02:45 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c45a4a02fc",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-c45a4a02fc",
+                  "name": "Toulouse vs PSG",
+                  "streams": [
+                    {
+                      "id": "st-c45a4a02fc",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-245e47f94f",
+                          "name": "Khầy Lương Khô",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Toulouse",
+            "team_b": "PSG",
+            "logo_a": "https://apiv3.apifootball.com/badges/3794_toulouse.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/100_psg.jpg",
+            "time": "02:45",
+            "date": "05/12",
+            "blv": "Khầy Lương Khô",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93287_bd8dbcf6_20261204.png?v=bd8dbcf6",
             "width": 1600,
             "height": 1200
           }
