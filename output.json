@@ -7,103 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-4262765e59",
-          "name": "Brazil U17 vs Morocco U17 | 22:00 03/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4262765e59",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-4262765e59",
-                  "name": "Brazil U17 vs Morocco U17",
-                  "streams": [
-                    {
-                      "id": "st-4262765e59",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-88fe1a05f9",
-                          "name": "BLV Khô Mật 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-d2d164212f",
-                          "name": "BLV Khô Mật 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub13.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "FIFA U17 World Cup",
-            "team_a": "Brazil U17",
-            "team_b": "Morocco U17",
-            "logo_a": "https://apiv3.apifootball.com/badges/31334_brazil-u17.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/30543_morocco-u17.jpg",
-            "time": "22:00",
-            "date": "03/12",
-            "blv": "BLV Khô Mật",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93087_4a52d3e0_20261203.png?v=4a52d3e0",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-5693a90522",
           "name": "Spain U17 vs Ireland U17 | 23:00 03/12",
@@ -174,7 +82,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93088_b709d506_20261203.png?v=b709d506",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93088_b709d506_20261204.png?v=b709d506",
             "width": 1600,
             "height": 1200
           }
@@ -266,7 +174,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92704_53ae6257_20261203.png?v=53ae6257",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92704_53ae6257_20261204.png?v=53ae6257",
             "width": 1600,
             "height": 1200
           }
@@ -341,7 +249,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92714_a9e80346_20261203.png?v=a9e80346",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92714_a9e80346_20261204.png?v=a9e80346",
             "width": 1600,
             "height": 1200
           }
@@ -433,7 +341,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92715_ec42f42d_20261203.png?v=ec42f42d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92715_ec42f42d_20261204.png?v=ec42f42d",
             "width": 1600,
             "height": 1200
           }
@@ -508,7 +416,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92729_9ed2f18e_20261203.png?v=9ed2f18e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92729_9ed2f18e_20261204.png?v=9ed2f18e",
             "width": 1600,
             "height": 1200
           }
@@ -583,7 +491,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92730_6ddd4f19_20261203.png?v=6ddd4f19",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92730_6ddd4f19_20261204.png?v=6ddd4f19",
             "width": 1600,
             "height": 1200
           }
@@ -658,7 +566,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92659_83c24f28_20261203.png?v=83c24f28",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92659_83c24f28_20261204.png?v=83c24f28",
             "width": 1600,
             "height": 1200
           }
@@ -733,7 +641,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92770_0af3b7be_20261203.png?v=0af3b7be",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92770_0af3b7be_20261204.png?v=0af3b7be",
             "width": 1600,
             "height": 1200
           }
@@ -808,7 +716,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92789_8e24d8a6_20261203.png?v=8e24d8a6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92789_8e24d8a6_20261204.png?v=8e24d8a6",
             "width": 1600,
             "height": 1200
           }
@@ -900,7 +808,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92826_0fa71531_20261203.png?v=0fa71531",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92826_0fa71531_20261204.png?v=0fa71531",
             "width": 1600,
             "height": 1200
           }
@@ -975,7 +883,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92836_1f411d73_20261203.png?v=1f411d73",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92836_1f411d73_20261204.png?v=1f411d73",
             "width": 1600,
             "height": 1200
           }
@@ -1067,7 +975,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94424_171c83d2_20261203.png?v=171c83d2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94424_171c83d2_20261204.png?v=171c83d2",
             "width": 1600,
             "height": 1200
           }
@@ -1142,7 +1050,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92895_a3881444_20261203.png?v=a3881444",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/92895_a3881444_20261204.png?v=a3881444",
             "width": 1600,
             "height": 1200
           }
@@ -1217,7 +1125,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94425_1ce553a7_20261203.png?v=1ce553a7",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94425_1ce553a7_20261204.png?v=1ce553a7",
             "width": 1600,
             "height": 1200
           }
@@ -1292,7 +1200,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93204_cc5f8c18_20261203.png?v=cc5f8c18",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93204_cc5f8c18_20261204.png?v=cc5f8c18",
             "width": 1600,
             "height": 1200
           }
@@ -1384,7 +1292,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93298_0f8eb0a2_20261203.png?v=0f8eb0a2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93298_0f8eb0a2_20261204.png?v=0f8eb0a2",
             "width": 1600,
             "height": 1200
           }
