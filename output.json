@@ -272,6 +272,81 @@
           }
         },
         {
+          "id": "xc-8b5071a886",
+          "name": "WS Wanderers vs Perth Glory | 15:40 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-8b5071a886",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-8b5071a886",
+                  "name": "WS Wanderers vs Perth Glory",
+                  "streams": [
+                    {
+                      "id": "st-8b5071a886",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "A-League Men",
+            "team_a": "WS Wanderers",
+            "team_b": "Perth Glory",
+            "logo_a": "https://apiv3.apifootball.com/badges/1051_western-sydney-wanderers.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/382_perth-glory.jpg",
+            "time": "15:40",
+            "date": "05/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93348_1e46d022_20261205.png?v=1e46d022",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-5855bcd129",
           "name": "Bac Ninh vs Hong Linh Ha Tinh | 18:00 05/12",
           "type": "single",
@@ -790,6 +865,81 @@
           }
         },
         {
+          "id": "xc-6c0a705180",
+          "name": "Leeds vs Ipswich | 22:00 05/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6c0a705180",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-6c0a705180",
+                  "name": "Leeds vs Ipswich",
+                  "streams": [
+                    {
+                      "id": "st-6c0a705180",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Premier League",
+            "team_a": "Leeds",
+            "team_b": "Ipswich",
+            "logo_a": "https://apiv3.apifootball.com/badges/3103_leeds-united.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3121_ipswich-town.jpg",
+            "time": "22:00",
+            "date": "05/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/93963_2ee08f2f_20261205.png?v=2ee08f2f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-fed47a84c2",
           "name": "Lille vs Auxerre | 23:15 05/12",
           "type": "single",
@@ -1044,6 +1194,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94555_8681a330_20261205.png?v=8681a330",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-037684511a",
+          "name": "Eintracht Frankfurt vs Werder Bremen | 00:30 06/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-037684511a",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-037684511a",
+                  "name": "Eintracht Frankfurt vs Werder Bremen",
+                  "streams": [
+                    {
+                      "id": "st-037684511a",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Eintracht Frankfurt",
+            "team_b": "Werder Bremen",
+            "logo_a": "https://apiv3.apifootball.com/badges/3945_eintracht-frankfurt.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3930_werder-bremen.jpg",
+            "time": "00:30",
+            "date": "06/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/94559_06274775_20261205.png?v=06274775",
             "width": 1600,
             "height": 1200
           }
