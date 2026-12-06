@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-69e2124d55",
-          "name": "Lazio vs Atalanta | 21:00 06/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-69e2124d55",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-69e2124d55",
-                  "name": "Lazio vs Atalanta",
-                  "streams": [
-                    {
-                      "id": "st-69e2124d55",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Serie A",
-            "team_a": "Lazio",
-            "team_b": "Atalanta",
-            "logo_a": "https://apiv3.apifootball.com/badges/93_lazio.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
-            "time": "21:00",
-            "date": "06/12",
-            "blv": "BLV Khô Cay",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95168_1fb0c201_20261206.png?v=1fb0c201",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-756065e970",
           "name": "Newcastle vs Sunderland | 21:00 06/12",
@@ -180,8 +105,8 @@
           }
         },
         {
-          "id": "xc-636a4f584b",
-          "name": "Everton vs Fulham | 21:00 06/12",
+          "id": "xc-69e2124d55",
+          "name": "Lazio vs Atalanta | 21:00 06/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -195,40 +120,23 @@
           ],
           "sources": [
             {
-              "id": "src-636a4f584b",
+              "id": "src-69e2124d55",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-636a4f584b",
-                  "name": "Everton vs Fulham",
+                  "id": "ct-69e2124d55",
+                  "name": "Lazio vs Atalanta",
                   "streams": [
                     {
-                      "id": "st-636a4f584b",
+                      "id": "st-69e2124d55",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -248,14 +156,14 @@
             }
           ],
           "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Everton",
-            "team_b": "Fulham",
-            "logo_a": "https://apiv3.apifootball.com/badges/3073_everton.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3085_fulham.jpg",
+            "league": "Serie A",
+            "team_a": "Lazio",
+            "team_b": "Atalanta",
+            "logo_a": "https://apiv3.apifootball.com/badges/93_lazio.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
             "time": "21:00",
             "date": "06/12",
-            "blv": "BLV Xôi Gấc",
+            "blv": "BLV Khô Cay",
             "is_live": true,
             "cate_type": "football",
             "status": "live",
@@ -266,7 +174,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95171_e863e292_20261206.png?v=e863e292",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95168_1fb0c201_20261206.png?v=1fb0c201",
             "width": 1600,
             "height": 1200
           }
@@ -1107,6 +1015,98 @@
           }
         },
         {
+          "id": "xc-be70692e2c",
+          "name": "Mali U17 vs Senegal U17 | 22:00 07/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-be70692e2c",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-be70692e2c",
+                  "name": "Mali U17 vs Senegal U17",
+                  "streams": [
+                    {
+                      "id": "st-be70692e2c",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-88fe1a05f9",
+                          "name": "BLV Khô Mật 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-d2d164212f",
+                          "name": "BLV Khô Mật 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub13.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Mali U17",
+            "team_b": "Senegal U17",
+            "logo_a": "https://apiv3.apifootball.com/badges/31360_mali-u17.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8913_senegal-u17.jpg",
+            "time": "22:00",
+            "date": "07/12",
+            "blv": "BLV Khô Mật",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95966_31de231f_20261206.png?v=31de231f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-97a8306cfa",
           "name": "Al Qadsiah vs Shamal | 23:00 07/12",
           "type": "single",
@@ -1269,6 +1269,98 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95649_e9a2dd4d_20261206.png?v=e9a2dd4d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-0142394057",
+          "name": "Venezia vs Sassuolo | 00:30 08/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0142394057",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-0142394057",
+                  "name": "Venezia vs Sassuolo",
+                  "streams": [
+                    {
+                      "id": "st-0142394057",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-88fe1a05f9",
+                          "name": "BLV Khô Mật 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_b30ba5315c/index.m3u8?token=ZNaU8SPI--3-JASIZXv-JImAVGukJOEv6T9_GMWMfU0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-d2d164212f",
+                          "name": "BLV Khô Mật 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub13.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Serie A",
+            "team_a": "Venezia",
+            "team_b": "Sassuolo",
+            "logo_a": "https://apiv3.apifootball.com/badges/5007_venezia.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/4975_sassuolo.jpg",
+            "time": "00:30",
+            "date": "08/12",
+            "blv": "BLV Khô Mật",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/95759_bfafdbdc_20261206.png?v=bfafdbdc",
             "width": 1600,
             "height": 1200
           }
