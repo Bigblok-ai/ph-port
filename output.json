@@ -589,6 +589,81 @@
           }
         },
         {
+          "id": "xc-eeddba1fbc",
+          "name": "Napoli vs Club Brugge KV | 03:00 09/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-eeddba1fbc",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-eeddba1fbc",
+                  "name": "Napoli vs Club Brugge KV",
+                  "streams": [
+                    {
+                      "id": "st-eeddba1fbc",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Champions League",
+            "team_a": "Napoli",
+            "team_b": "Club Brugge KV",
+            "logo_a": "https://apiv3.apifootball.com/badges/152_napoli.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/94_club-brugge.jpg",
+            "time": "03:00",
+            "date": "09/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96064_607506a1_20261208.png?v=607506a1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-a14030443a",
           "name": "Gamba Osaka vs Urawa Reds | 16:00 09/12",
           "type": "single",
