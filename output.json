@@ -514,6 +514,81 @@
           }
         },
         {
+          "id": "xc-c9f86254c8",
+          "name": "Slovan Bratislava vs Shakhtar Donetsk | 00:45 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c9f86254c8",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-c9f86254c8",
+                  "name": "Slovan Bratislava vs Shakhtar Donetsk",
+                  "streams": [
+                    {
+                      "id": "st-c9f86254c8",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Champions League",
+            "team_a": "Slovan Bratislava",
+            "team_b": "Shakhtar Donetsk",
+            "logo_a": "https://apiv3.apifootball.com/badges/6565_slovan-bratislava.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/78_shakhtar-donetsk.jpg",
+            "time": "00:45",
+            "date": "10/12",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96253_7a6f9536_20261209.png?v=7a6f9536",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-ce1542ca94",
           "name": "Rayo Vallecano vs Ath Bilbao | 02:00 10/12",
           "type": "single",
@@ -826,6 +901,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96291_1f016be6_20261209.png?v=1f016be6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-553e47e969",
+          "name": "PSV vs Atl. Madrid | 03:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-553e47e969",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-553e47e969",
+                  "name": "PSV vs Atl. Madrid",
+                  "streams": [
+                    {
+                      "id": "st-553e47e969",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Champions League",
+            "team_a": "PSV",
+            "team_b": "Atl. Madrid",
+            "logo_a": "https://apiv3.apifootball.com/badges/150_psv.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/73_atletico-de-madrid.jpg",
+            "time": "03:00",
+            "date": "10/12",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96292_3e207846_20261209.png?v=3e207846",
             "width": 1600,
             "height": 1200
           }
