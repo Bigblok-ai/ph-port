@@ -151,7 +151,7 @@
             "cate_type": "football",
             "status": "live",
             "home_score": 0,
-            "away_score": 1
+            "away_score": 2
           },
           "image": {
             "padding": 1,
@@ -492,6 +492,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96293_f5a76d8d_20261210.png?v=f5a76d8d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-515eacbc60",
+          "name": "Lion City vs Persib Bandung | 18:30 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-515eacbc60",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-515eacbc60",
+                  "name": "Lion City vs Persib Bandung",
+                  "streams": [
+                    {
+                      "id": "st-515eacbc60",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ASEAN Club Championship",
+            "team_a": "Lion City",
+            "team_b": "Persib Bandung",
+            "logo_a": "https://apiv3.apifootball.com/badges/468_lion-city-sailors-fc.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/4715_persib-bandung.jpg",
+            "time": "18:30",
+            "date": "10/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96302_0beab90f_20261210.png?v=0beab90f",
             "width": 1600,
             "height": 1200
           }
@@ -1310,6 +1385,156 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96485_e3f05b59_20261210.png?v=e3f05b59",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-4f66cc3378",
+          "name": "Rennes vs Din. Zagreb | 00:45 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4f66cc3378",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-4f66cc3378",
+                  "name": "Rennes vs Din. Zagreb",
+                  "streams": [
+                    {
+                      "id": "st-4f66cc3378",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Europa League",
+            "team_a": "Rennes",
+            "team_b": "Din. Zagreb",
+            "logo_a": "https://apiv3.apifootball.com/badges/91_rennes.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/121_dinamo-zagreb.jpg",
+            "time": "00:45",
+            "date": "11/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96487_153cb96c_20261210.png?v=153cb96c",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-97488cc929",
+          "name": "St. Truiden vs Ajax | 03:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-97488cc929",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-97488cc929",
+                  "name": "St. Truiden vs Ajax",
+                  "streams": [
+                    {
+                      "id": "st-97488cc929",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Conference League",
+            "team_a": "St. Truiden",
+            "team_b": "Ajax",
+            "logo_a": "https://apiv3.apifootball.com/badges/1368_sint-truiden.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/86_ajax.jpg",
+            "time": "03:00",
+            "date": "11/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96498_11bd2475_20261210.png?v=11bd2475",
             "width": 1600,
             "height": 1200
           }
