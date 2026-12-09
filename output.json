@@ -167,7 +167,7 @@
             "is_live": true,
             "cate_type": "football",
             "status": "live",
-            "home_score": 3,
+            "home_score": 4,
             "away_score": 0
           },
           "image": {
@@ -1327,6 +1327,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96349_84f5aab3_20261209.png?v=84f5aab3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-f3d25666cd",
+          "name": "France U17 vs Italy U17 | 22:00 10/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f3d25666cd",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-f3d25666cd",
+                  "name": "France U17 vs Italy U17",
+                  "streams": [
+                    {
+                      "id": "st-f3d25666cd",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "France U17",
+            "team_b": "Italy U17",
+            "logo_a": "https://apiv3.apifootball.com/badges/21913_france-u17.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8919_italy-u17.jpg",
+            "time": "22:00",
+            "date": "10/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96754_a2f20a45_20261209.png?v=a2f20a45",
             "width": 1600,
             "height": 1200
           }
