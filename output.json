@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-51c337bea5",
-          "name": "Kawasaki Frontale vs Yokohama F. Marinos | 17:00 09/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-51c337bea5",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-51c337bea5",
-                  "name": "Kawasaki Frontale vs Yokohama F. Marinos",
-                  "streams": [
-                    {
-                      "id": "st-51c337bea5",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Emperor Cup",
-            "team_a": "Kawasaki Frontale",
-            "team_b": "Yokohama F. Marinos",
-            "logo_a": "https://apiv3.apifootball.com/badges/417_kawasaki-frontale.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/387_yokohama-f.-marinos.jpg",
-            "time": "17:00",
-            "date": "09/12",
-            "blv": "BLV Tam Mao",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96091_29be064d_20261209.png?v=29be064d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-ffb6cf6296",
           "name": "Tampines vs Ho Chi Minh | 18:30 09/12",
