@@ -572,6 +572,81 @@
           }
         },
         {
+          "id": "xc-46eb89815a",
+          "name": "Trabzonspor vs Jablonec | 00:45 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-46eb89815a",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-46eb89815a",
+                  "name": "Trabzonspor vs Jablonec",
+                  "streams": [
+                    {
+                      "id": "st-46eb89815a",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Conference League",
+            "team_a": "Trabzonspor",
+            "team_b": "Jablonec",
+            "logo_a": "https://apiv3.apifootball.com/badges/7689_trabzonspor.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/239_jablonec.jpg",
+            "time": "00:45",
+            "date": "11/12",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96478_0b1a74a0_20261210.png?v=0b1a74a0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-bb9312a183",
           "name": "H. Beer Sheva vs Juventus | 00:45 11/12",
           "type": "single",
@@ -1131,6 +1206,81 @@
           }
         },
         {
+          "id": "xc-a61a12d1bc",
+          "name": "Lyon vs Royale Union SG | 03:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-a61a12d1bc",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-a61a12d1bc",
+                  "name": "Lyon vs Royale Union SG",
+                  "streams": [
+                    {
+                      "id": "st-a61a12d1bc",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Europa League",
+            "team_a": "Lyon",
+            "team_b": "Royale Union SG",
+            "logo_a": "https://apiv3.apifootball.com/badges/3815_olympique-lyonnais.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/1373_union-saint-gilloise.jpg",
+            "time": "03:00",
+            "date": "11/12",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96506_c8bc8798_20261210.png?v=c8bc8798",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-f4090fef41",
           "name": "Real Sociedad vs Torreense | 03:00 11/12",
           "type": "single",
@@ -1218,6 +1368,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96507_745a8d01_20261210.png?v=745a8d01",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-3cd2c7e2f1",
+          "name": "Perth Glory vs Melbourne City | 17:45 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3cd2c7e2f1",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-3cd2c7e2f1",
+                  "name": "Perth Glory vs Melbourne City",
+                  "streams": [
+                    {
+                      "id": "st-3cd2c7e2f1",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "A-League Men",
+            "team_a": "Perth Glory",
+            "team_b": "Melbourne City",
+            "logo_a": "https://apiv3.apifootball.com/badges/382_perth-glory.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/401_melbourne-city-fc.jpg",
+            "time": "17:45",
+            "date": "11/12",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96529_5e7226a9_20261210.png?v=5e7226a9",
             "width": 1600,
             "height": 1200
           }
