@@ -7,11 +7,86 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (4 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
+        {
+          "id": "xc-97488cc929",
+          "name": "St. Truiden vs Ajax | 03:00 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-97488cc929",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-97488cc929",
+                  "name": "St. Truiden vs Ajax",
+                  "streams": [
+                    {
+                      "id": "st-97488cc929",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Conference League",
+            "team_a": "St. Truiden",
+            "team_b": "Ajax",
+            "logo_a": "https://apiv3.apifootball.com/badges/1368_sint-truiden.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/86_ajax.jpg",
+            "time": "03:00",
+            "date": "11/12",
+            "blv": "BLV Khô Cay",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 2,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96498_11bd2475_20261211.png?v=11bd2475",
+            "width": 1600,
+            "height": 1200
+          }
+        },
         {
           "id": "xc-eacb23e445",
           "name": "Bayer Leverkusen vs Besiktas | 03:00 11/12",
@@ -92,7 +167,7 @@
             "is_live": true,
             "cate_type": "football",
             "status": "live",
-            "home_score": 2,
+            "home_score": 3,
             "away_score": 0
           },
           "image": {
@@ -100,81 +175,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96501_0b946f26_20261211.png?v=0b946f26",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-912ac8d7c7",
-          "name": "Bournemouth vs Plzen | 03:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-912ac8d7c7",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-912ac8d7c7",
-                  "name": "Bournemouth vs Plzen",
-                  "streams": [
-                    {
-                      "id": "st-912ac8d7c7",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Europa League",
-            "team_a": "Bournemouth",
-            "team_b": "Plzen",
-            "logo_a": "https://apiv3.apifootball.com/badges/3071_afc-bournemouth.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/114_viktoria-plze.jpg",
-            "time": "03:00",
-            "date": "11/12",
-            "blv": "BLV Khô Cá",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 3
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96503_e99fc219_20261211.png?v=e99fc219",
             "width": 1600,
             "height": 1200
           }
@@ -255,8 +255,8 @@
           }
         },
         {
-          "id": "xc-97488cc929",
-          "name": "St. Truiden vs Ajax | 03:00 11/12",
+          "id": "xc-912ac8d7c7",
+          "name": "Bournemouth vs Plzen | 03:00 11/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -270,15 +270,90 @@
           ],
           "sources": [
             {
-              "id": "src-97488cc929",
+              "id": "src-912ac8d7c7",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-97488cc929",
-                  "name": "St. Truiden vs Ajax",
+                  "id": "ct-912ac8d7c7",
+                  "name": "Bournemouth vs Plzen",
                   "streams": [
                     {
-                      "id": "st-97488cc929",
+                      "id": "st-912ac8d7c7",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Europa League",
+            "team_a": "Bournemouth",
+            "team_b": "Plzen",
+            "logo_a": "https://apiv3.apifootball.com/badges/3071_afc-bournemouth.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/114_viktoria-plze.jpg",
+            "time": "03:00",
+            "date": "11/12",
+            "blv": "BLV Khô Cá",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 2,
+            "away_score": 3
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96503_e99fc219_20261211.png?v=e99fc219",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-0f034de31a",
+          "name": "Adelaide United vs Macarthur FC | 15:40 11/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-0f034de31a",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-0f034de31a",
+                  "name": "Adelaide United vs Macarthur FC",
+                  "streams": [
+                    {
+                      "id": "st-0f034de31a",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
@@ -306,100 +381,25 @@
             }
           ],
           "org_metadata": {
-            "league": "UEFA Conference League",
-            "team_a": "St. Truiden",
-            "team_b": "Ajax",
-            "logo_a": "https://apiv3.apifootball.com/badges/1368_sint-truiden.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/86_ajax.jpg",
-            "time": "03:00",
+            "league": "A-League Men",
+            "team_a": "Adelaide United",
+            "team_b": "Macarthur FC",
+            "logo_a": "https://apiv3.apifootball.com/badges/1052_adelaide-united-fc.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/1053_macarthur-fc.jpg",
+            "time": "15:40",
             "date": "11/12",
             "blv": "BLV Khô Cay",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
+            "status": "scheduled",
+            "home_score": 0,
             "away_score": 0
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96498_11bd2475_20261211.png?v=11bd2475",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-7b2b235d09",
-          "name": "AC Milan vs Sunderland | 03:00 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7b2b235d09",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-7b2b235d09",
-                  "name": "AC Milan vs Sunderland",
-                  "streams": [
-                    {
-                      "id": "st-7b2b235d09",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "UEFA Europa League",
-            "team_a": "AC Milan",
-            "team_b": "Sunderland",
-            "logo_a": "https://apiv3.apifootball.com/badges/159_milan.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3111_sunderland.jpg",
-            "time": "03:00",
-            "date": "11/12",
-            "blv": "BLV Khô Cóc",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 3,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96500_0d5b4edc_20261211.png?v=0d5b4edc",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96521_1be46027_20261211.png?v=1be46027",
             "width": 1600,
             "height": 1200
           }
@@ -901,6 +901,98 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96858_90f54d3f_20261211.png?v=90f54d3f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-50ffd20fbe",
+          "name": "Elche vs Sevilla | 03:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-50ffd20fbe",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-50ffd20fbe",
+                  "name": "Elche vs Sevilla",
+                  "streams": [
+                    {
+                      "id": "st-50ffd20fbe",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-30546710d8",
+                          "name": "BLV Xôi Gấc 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-f6cba213a8",
+                          "name": "BLV Xôi Gấc 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub11.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Elche",
+            "team_b": "Sevilla",
+            "logo_a": "https://apiv3.apifootball.com/badges/7274_elche.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/89_sevilla.jpg",
+            "time": "03:00",
+            "date": "12/12",
+            "blv": "BLV Xôi Gấc",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96864_942d4ae0_20261211.png?v=942d4ae0",
             "width": 1600,
             "height": 1200
           }
