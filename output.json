@@ -163,6 +163,81 @@
           }
         },
         {
+          "id": "xc-d0db84a6fb",
+          "name": "Magdeburg vs Nurnberg | 00:30 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d0db84a6fb",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-d0db84a6fb",
+                  "name": "Magdeburg vs Nurnberg",
+                  "streams": [
+                    {
+                      "id": "st-d0db84a6fb",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "2. Bundesliga",
+            "team_a": "Magdeburg",
+            "team_b": "Nurnberg",
+            "logo_a": "https://apiv3.apifootball.com/badges/3960_magdeburg.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3924_nurnberg.jpg",
+            "time": "00:30",
+            "date": "12/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96789_c4c045db_20261211.png?v=c4c045db",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-c6f60fbe43",
           "name": "Al Ittihad vs Al Ahli SC | 00:30 12/12",
           "type": "single",
@@ -567,6 +642,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96864_942d4ae0_20261211.png?v=942d4ae0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-9bb697859b",
+          "name": "Auckland FC vs Sydney FC | 11:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9bb697859b",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-9bb697859b",
+                  "name": "Auckland FC vs Sydney FC",
+                  "streams": [
+                    {
+                      "id": "st-9bb697859b",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "A-League Men",
+            "team_a": "Auckland FC",
+            "team_b": "Sydney FC",
+            "logo_a": "https://apiv3.apifootball.com/badges/36856_auckland.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/390_sydney.jpg",
+            "time": "11:00",
+            "date": "12/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96882_8be62ecf_20261211.png?v=8be62ecf",
             "width": 1600,
             "height": 1200
           }
@@ -1015,6 +1165,81 @@
           }
         },
         {
+          "id": "xc-f73cdbff57",
+          "name": "Ipswich vs Newcastle | 22:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-f73cdbff57",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-f73cdbff57",
+                  "name": "Ipswich vs Newcastle",
+                  "streams": [
+                    {
+                      "id": "st-f73cdbff57",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Premier League",
+            "team_a": "Ipswich",
+            "team_b": "Newcastle",
+            "logo_a": "https://apiv3.apifootball.com/badges/3121_ipswich-town.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3100_newcastle-united.jpg",
+            "time": "22:00",
+            "date": "12/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97361_05e6105a_20261211.png?v=05e6105a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-42d586cc59",
           "name": "Villarreal vs Rayo Vallecano | 22:15 12/12",
           "type": "single",
@@ -1149,6 +1374,23 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
+                        },
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -1165,7 +1407,7 @@
             "logo_b": "https://apiv3.apifootball.com/badges/88_chelsea.jpg",
             "time": "00:30",
             "date": "13/12",
-            "blv": "BLV Xôi Gấc",
+            "blv": "BLV Xôi Gấc, BLV Khô Cá",
             "is_live": false,
             "cate_type": "football",
             "status": "scheduled",
