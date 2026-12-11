@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-0f034de31a",
-          "name": "Adelaide United vs Macarthur FC | 15:40 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0f034de31a",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-0f034de31a",
-                  "name": "Adelaide United vs Macarthur FC",
-                  "streams": [
-                    {
-                      "id": "st-0f034de31a",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "A-League Men",
-            "team_a": "Adelaide United",
-            "team_b": "Macarthur FC",
-            "logo_a": "https://apiv3.apifootball.com/badges/1052_adelaide-united-fc.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/1053_macarthur-fc.jpg",
-            "time": "15:40",
-            "date": "11/12",
-            "blv": "BLV Khô Cay",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96521_1be46027_20261211.png?v=1be46027",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-3cd2c7e2f1",
           "name": "Perth Glory vs Melbourne City | 17:45 11/12",
@@ -589,81 +514,6 @@
           }
         },
         {
-          "id": "xc-69c9cbf675",
-          "name": "Auxerre vs Toulouse | 02:45 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-69c9cbf675",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-69c9cbf675",
-                  "name": "Auxerre vs Toulouse",
-                  "streams": [
-                    {
-                      "id": "st-69c9cbf675",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Ligue 1",
-            "team_a": "Auxerre",
-            "team_b": "Toulouse",
-            "logo_a": "https://apiv3.apifootball.com/badges/3797_auxerre.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3794_toulouse.jpg",
-            "time": "02:45",
-            "date": "12/12",
-            "blv": "BLV Khô Cay",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96859_ac7075bd_20261211.png?v=ac7075bd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-50ffd20fbe",
           "name": "Elche vs Sevilla | 03:00 12/12",
           "type": "single",
@@ -940,6 +790,81 @@
           }
         },
         {
+          "id": "xc-4fac3d24a9",
+          "name": "Levante vs Alaves | 20:00 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4fac3d24a9",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-4fac3d24a9",
+                  "name": "Levante vs Alaves",
+                  "streams": [
+                    {
+                      "id": "st-4fac3d24a9",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Levante",
+            "team_b": "Alaves",
+            "logo_a": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7275_alaves.jpg",
+            "time": "20:00",
+            "date": "12/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97092_ac0ef815_20261211.png?v=ac0ef815",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-22eb494ae7",
           "name": "FC Koln vs RB Leipzig | 21:30 12/12",
           "type": "single",
@@ -1119,6 +1044,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97360_e4ee898d_20261211.png?v=e4ee898d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-42d586cc59",
+          "name": "Villarreal vs Rayo Vallecano | 22:15 12/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-42d586cc59",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-42d586cc59",
+                  "name": "Villarreal vs Rayo Vallecano",
+                  "streams": [
+                    {
+                      "id": "st-42d586cc59",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Villarreal",
+            "team_b": "Rayo Vallecano",
+            "logo_a": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7264_rayo-vallecano.jpg",
+            "time": "22:15",
+            "date": "12/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97490_7c2ad020_20261211.png?v=7c2ad020",
             "width": 1600,
             "height": 1200
           }
