@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-4a6f429694",
-          "name": "Al Kholood vs Al Hilal | 21:50 11/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-4a6f429694",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-4a6f429694",
-                  "name": "Al Kholood vs Al Hilal",
-                  "streams": [
-                    {
-                      "id": "st-4a6f429694",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi League",
-            "team_a": "Al Kholood",
-            "team_b": "Al Hilal",
-            "logo_a": "https://apiv3.apifootball.com/badges/18893_al-kholood.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/366_al-hilal-fc.jpg",
-            "time": "21:50",
-            "date": "11/12",
-            "blv": "BLV Khô Cá",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96634_ccaad7d4_20261211.png?v=ccaad7d4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-b06fcd6666",
           "name": "Corum vs Amedspor | 00:00 12/12",
@@ -157,7 +82,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96782_e6f0d937_20261211.png?v=e6f0d937",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96782_e6f0d937_20261212.png?v=e6f0d937",
             "width": 1600,
             "height": 1200
           }
@@ -232,7 +157,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96789_c4c045db_20261211.png?v=c4c045db",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96789_c4c045db_20261212.png?v=c4c045db",
             "width": 1600,
             "height": 1200
           }
@@ -307,7 +232,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96794_0ab4a8ac_20261211.png?v=0ab4a8ac",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96794_0ab4a8ac_20261212.png?v=0ab4a8ac",
             "width": 1600,
             "height": 1200
           }
@@ -382,7 +307,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96848_077fe183_20261211.png?v=077fe183",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96848_077fe183_20261212.png?v=077fe183",
             "width": 1600,
             "height": 1200
           }
@@ -474,7 +399,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96858_90f54d3f_20261211.png?v=90f54d3f",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96858_90f54d3f_20261212.png?v=90f54d3f",
             "width": 1600,
             "height": 1200
           }
@@ -549,7 +474,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96859_ac7075bd_20261211.png?v=ac7075bd",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96859_ac7075bd_20261212.png?v=ac7075bd",
             "width": 1600,
             "height": 1200
           }
@@ -641,7 +566,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96864_942d4ae0_20261211.png?v=942d4ae0",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96864_942d4ae0_20261212.png?v=942d4ae0",
             "width": 1600,
             "height": 1200
           }
@@ -716,7 +641,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96882_8be62ecf_20261211.png?v=8be62ecf",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96882_8be62ecf_20261212.png?v=8be62ecf",
             "width": 1600,
             "height": 1200
           }
@@ -791,7 +716,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96888_f90d3fca_20261211.png?v=f90d3fca",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96888_f90d3fca_20261212.png?v=f90d3fca",
             "width": 1600,
             "height": 1200
           }
@@ -883,7 +808,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96897_625f2d7e_20261211.png?v=625f2d7e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96897_625f2d7e_20261212.png?v=625f2d7e",
             "width": 1600,
             "height": 1200
           }
@@ -958,7 +883,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96914_fbe959dc_20261211.png?v=fbe959dc",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96914_fbe959dc_20261212.png?v=fbe959dc",
             "width": 1600,
             "height": 1200
           }
@@ -1050,7 +975,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96967_a4831403_20261211.png?v=a4831403",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/96967_a4831403_20261212.png?v=a4831403",
             "width": 1600,
             "height": 1200
           }
@@ -1125,7 +1050,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97092_ac0ef815_20261211.png?v=ac0ef815",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97092_ac0ef815_20261212.png?v=ac0ef815",
             "width": 1600,
             "height": 1200
           }
@@ -1200,7 +1125,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97255_cb302690_20261211.png?v=cb302690",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97255_cb302690_20261212.png?v=cb302690",
             "width": 1600,
             "height": 1200
           }
@@ -1292,7 +1217,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97256_a85ce902_20261211.png?v=a85ce902",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97256_a85ce902_20261212.png?v=a85ce902",
             "width": 1600,
             "height": 1200
           }
@@ -1384,7 +1309,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97360_e4ee898d_20261211.png?v=e4ee898d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97360_e4ee898d_20261212.png?v=e4ee898d",
             "width": 1600,
             "height": 1200
           }
@@ -1459,7 +1384,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97361_05e6105a_20261211.png?v=05e6105a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97361_05e6105a_20261212.png?v=05e6105a",
             "width": 1600,
             "height": 1200
           }
@@ -1534,7 +1459,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97490_7c2ad020_20261211.png?v=7c2ad020",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97490_7c2ad020_20261212.png?v=7c2ad020",
             "width": 1600,
             "height": 1200
           }
@@ -1643,7 +1568,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97701_f66e7ea8_20261211.png?v=f66e7ea8",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97701_f66e7ea8_20261212.png?v=f66e7ea8",
             "width": 1600,
             "height": 1200
           }
@@ -1735,7 +1660,82 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97797_6de4f1f4_20261211.png?v=6de4f1f4",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97797_6de4f1f4_20261212.png?v=6de4f1f4",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-d69ba2d123",
+          "name": "Sanfrecce Hiroshima vs Kashima Antlers | 12:00 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d69ba2d123",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-d69ba2d123",
+                  "name": "Sanfrecce Hiroshima vs Kashima Antlers",
+                  "streams": [
+                    {
+                      "id": "st-d69ba2d123",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "J1 League",
+            "team_a": "Sanfrecce Hiroshima",
+            "team_b": "Kashima Antlers",
+            "logo_a": "https://apiv3.apifootball.com/badges/5046_sanfrecce-hiroshima.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/5053_kashima-antlers.jpg",
+            "time": "12:00",
+            "date": "13/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97807_719c40c3_20261212.png?v=719c40c3",
             "width": 1600,
             "height": 1200
           }
