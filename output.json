@@ -7,103 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-507316e0ea",
-          "name": "Fulham vs Brentford | 22:00 12/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-507316e0ea",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-507316e0ea",
-                  "name": "Fulham vs Brentford",
-                  "streams": [
-                    {
-                      "id": "st-507316e0ea",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Fulham",
-            "team_b": "Brentford",
-            "logo_a": "https://apiv3.apifootball.com/badges/3085_fulham.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3086_brentford.jpg",
-            "time": "22:00",
-            "date": "12/12",
-            "blv": "BLV Xôi Gấc",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97360_e4ee898d_20261212.png?v=e4ee898d",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-c3586a0d3b",
           "name": "Liverpool vs Leeds | 22:00 12/12",
@@ -191,14 +99,14 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97362_dbdc1483_20261212.png?v=dbdc1483",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97362_dbdc1483_20261213.png?v=dbdc1483",
             "width": 1600,
             "height": 1200
           }
         },
         {
-          "id": "xc-f73cdbff57",
-          "name": "Ipswich vs Newcastle | 22:00 12/12",
+          "id": "xc-507316e0ea",
+          "name": "Fulham vs Brentford | 22:00 12/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -212,23 +120,40 @@
           ],
           "sources": [
             {
-              "id": "src-f73cdbff57",
+              "id": "src-507316e0ea",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-f73cdbff57",
-                  "name": "Ipswich vs Newcastle",
+                  "id": "ct-507316e0ea",
+                  "name": "Fulham vs Brentford",
                   "streams": [
                     {
-                      "id": "st-f73cdbff57",
+                      "id": "st-507316e0ea",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
+                          "id": "lnk-30546710d8",
+                          "name": "BLV Xôi Gấc 1",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-f6cba213a8",
+                          "name": "BLV Xôi Gấc 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub11.flv",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -249,24 +174,24 @@
           ],
           "org_metadata": {
             "league": "Premier League",
-            "team_a": "Ipswich",
-            "team_b": "Newcastle",
-            "logo_a": "https://apiv3.apifootball.com/badges/3121_ipswich-town.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3100_newcastle-united.jpg",
+            "team_a": "Fulham",
+            "team_b": "Brentford",
+            "logo_a": "https://apiv3.apifootball.com/badges/3085_fulham.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3086_brentford.jpg",
             "time": "22:00",
             "date": "12/12",
-            "blv": "BLV Khô Cá",
+            "blv": "BLV Xôi Gấc",
             "is_live": true,
             "cate_type": "football",
             "status": "live",
             "home_score": 0,
-            "away_score": 3
+            "away_score": 2
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97361_05e6105a_20261212.png?v=05e6105a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97360_e4ee898d_20261213.png?v=e4ee898d",
             "width": 1600,
             "height": 1200
           }
@@ -341,7 +266,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97490_7c2ad020_20261212.png?v=7c2ad020",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97490_7c2ad020_20261213.png?v=7c2ad020",
             "width": 1600,
             "height": 1200
           }
@@ -416,7 +341,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97705_8bcd06a0_20261212.png?v=8bcd06a0",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97705_8bcd06a0_20261213.png?v=8bcd06a0",
             "width": 1600,
             "height": 1200
           }
@@ -484,14 +409,14 @@
             "is_live": true,
             "cate_type": "football",
             "status": "live",
-            "home_score": 1,
+            "home_score": 2,
             "away_score": 0
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97553_1ad54521_20261212.png?v=1ad54521",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97553_1ad54521_20261213.png?v=1ad54521",
             "width": 1600,
             "height": 1200
           }
@@ -600,7 +525,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97701_f66e7ea8_20261212.png?v=f66e7ea8",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97701_f66e7ea8_20261213.png?v=f66e7ea8",
             "width": 1600,
             "height": 1200
           }
@@ -675,7 +600,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97696_f321503a_20261212.png?v=f321503a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97696_f321503a_20261213.png?v=f321503a",
             "width": 1600,
             "height": 1200
           }
@@ -767,7 +692,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97700_6b8a87e4_20261212.png?v=6b8a87e4",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97700_6b8a87e4_20261213.png?v=6b8a87e4",
             "width": 1600,
             "height": 1200
           }
@@ -859,7 +784,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97767_1fb1c94d_20261212.png?v=1fb1c94d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97767_1fb1c94d_20261213.png?v=1fb1c94d",
             "width": 1600,
             "height": 1200
           }
@@ -934,7 +859,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97774_960e3524_20261212.png?v=960e3524",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97774_960e3524_20261213.png?v=960e3524",
             "width": 1600,
             "height": 1200
           }
@@ -1009,7 +934,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97797_6de4f1f4_20261212.png?v=6de4f1f4",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97797_6de4f1f4_20261213.png?v=6de4f1f4",
             "width": 1600,
             "height": 1200
           }
@@ -1084,7 +1009,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97807_719c40c3_20261212.png?v=719c40c3",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97807_719c40c3_20261213.png?v=719c40c3",
             "width": 1600,
             "height": 1200
           }
@@ -1159,7 +1084,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97815_e1afc392_20261212.png?v=e1afc392",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97815_e1afc392_20261213.png?v=e1afc392",
             "width": 1600,
             "height": 1200
           }
@@ -1251,7 +1176,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97859_6d1f0b6e_20261212.png?v=6d1f0b6e",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97859_6d1f0b6e_20261213.png?v=6d1f0b6e",
             "width": 1600,
             "height": 1200
           }
@@ -1326,7 +1251,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97981_d030c484_20261212.png?v=d030c484",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97981_d030c484_20261213.png?v=d030c484",
             "width": 1600,
             "height": 1200
           }
@@ -1418,7 +1343,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98828_ba71acd5_20261212.png?v=ba71acd5",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98828_ba71acd5_20261213.png?v=ba71acd5",
             "width": 1600,
             "height": 1200
           }
@@ -1493,7 +1418,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98267_b2b5af5a_20261212.png?v=b2b5af5a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98267_b2b5af5a_20261213.png?v=b2b5af5a",
             "width": 1600,
             "height": 1200
           }
@@ -1568,7 +1493,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98270_1c124ea2_20261212.png?v=1c124ea2",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98270_1c124ea2_20261213.png?v=1c124ea2",
             "width": 1600,
             "height": 1200
           }
@@ -1643,7 +1568,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98271_39611ea8_20261212.png?v=39611ea8",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98271_39611ea8_20261213.png?v=39611ea8",
             "width": 1600,
             "height": 1200
           }
@@ -1735,7 +1660,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98272_c8fd5b53_20261212.png?v=c8fd5b53",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98272_c8fd5b53_20261213.png?v=c8fd5b53",
             "width": 1600,
             "height": 1200
           }
@@ -1827,7 +1752,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98465_cbbe76eb_20261212.png?v=cbbe76eb",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98465_cbbe76eb_20261213.png?v=cbbe76eb",
             "width": 1600,
             "height": 1200
           }
@@ -1919,7 +1844,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98829_e4c50240_20261212.png?v=e4c50240",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98829_e4c50240_20261213.png?v=e4c50240",
             "width": 1600,
             "height": 1200
           }
@@ -1994,7 +1919,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98507_fc980857_20261212.png?v=fc980857",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98507_fc980857_20261213.png?v=fc980857",
             "width": 1600,
             "height": 1200
           }
@@ -2069,7 +1994,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98621_c85e6593_20261212.png?v=c85e6593",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98621_c85e6593_20261213.png?v=c85e6593",
             "width": 1600,
             "height": 1200
           }
@@ -2161,7 +2086,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98653_5c388e93_20261212.png?v=5c388e93",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98653_5c388e93_20261213.png?v=5c388e93",
             "width": 1600,
             "height": 1200
           }
@@ -2236,7 +2161,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98657_7d25e9e9_20261212.png?v=7d25e9e9",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98657_7d25e9e9_20261213.png?v=7d25e9e9",
             "width": 1600,
             "height": 1200
           }
