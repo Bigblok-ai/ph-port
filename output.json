@@ -7,7 +7,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -170,10 +170,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -239,9 +239,9 @@
             "time": "22:00",
             "date": "12/12",
             "blv": "BLV Xôi Gấc",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -262,10 +262,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -314,9 +314,9 @@
             "time": "22:00",
             "date": "12/12",
             "blv": "BLV Khô Cá",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -337,10 +337,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -406,9 +406,9 @@
             "time": "22:00",
             "date": "12/12",
             "blv": "BLV Khô Mật",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -572,8 +572,8 @@
           }
         },
         {
-          "id": "xc-c10e99093e",
-          "name": "Toulouse W vs PSG W | 00:00 13/12",
+          "id": "xc-f878e844bd",
+          "name": "PSG vs Paris FC | 23:15 12/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -587,15 +587,15 @@
           ],
           "sources": [
             {
-              "id": "src-c10e99093e",
+              "id": "src-f878e844bd",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-c10e99093e",
-                  "name": "Toulouse W vs PSG W",
+                  "id": "ct-f878e844bd",
+                  "name": "PSG vs Paris FC",
                   "streams": [
                     {
-                      "id": "st-c10e99093e",
+                      "id": "st-f878e844bd",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
@@ -623,13 +623,13 @@
             }
           ],
           "org_metadata": {
-            "league": "Première Ligue",
-            "team_a": "Toulouse W",
-            "team_b": "PSG W",
-            "logo_a": "",
-            "logo_b": "https://apiv3.apifootball.com/badges/29_psg-w.jpg",
-            "time": "00:00",
-            "date": "13/12",
+            "league": "Ligue 1",
+            "team_a": "PSG",
+            "team_b": "Paris FC",
+            "logo_a": "https://apiv3.apifootball.com/badges/100_psg.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3796_paris-fc.jpg",
+            "time": "23:15",
+            "date": "12/12",
             "blv": "Khầy Lương Khô",
             "is_live": false,
             "cate_type": "football",
@@ -641,7 +641,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97685_ab72daef_20261212.png?v=ab72daef",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97553_1ad54521_20261212.png?v=1ad54521",
             "width": 1600,
             "height": 1200
           }
@@ -1090,98 +1090,6 @@
           }
         },
         {
-          "id": "xc-66f5a39191",
-          "name": "Vancouver Whitecaps vs St. Louis City | 09:00 13/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-66f5a39191",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-66f5a39191",
-                  "name": "Vancouver Whitecaps vs St. Louis City",
-                  "streams": [
-                    {
-                      "id": "st-66f5a39191",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "MLS",
-            "team_a": "Vancouver Whitecaps",
-            "team_b": "St. Louis City",
-            "logo_a": "https://apiv3.apifootball.com/badges/289_vancouver-whitecaps-fc.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/30449_st.-louis-city.jpg",
-            "time": "09:00",
-            "date": "13/12",
-            "blv": "BLV Xôi Gấc",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/97797_6de4f1f4_20261212.png?v=6de4f1f4",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-d69ba2d123",
           "name": "Sanfrecce Hiroshima vs Kashima Antlers | 12:00 13/12",
           "type": "single",
@@ -1424,6 +1332,98 @@
           }
         },
         {
+          "id": "xc-d5e8c75999",
+          "name": "Senegal U17 vs France U17 | 19:30 13/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d5e8c75999",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-d5e8c75999",
+                  "name": "Senegal U17 vs France U17",
+                  "streams": [
+                    {
+                      "id": "st-d5e8c75999",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-30546710d8",
+                          "name": "BLV Xôi Gấc 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-f6cba213a8",
+                          "name": "BLV Xôi Gấc 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub11.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "FIFA U17 World Cup",
+            "team_a": "Senegal U17",
+            "team_b": "France U17",
+            "logo_a": "https://apiv3.apifootball.com/badges/8913_senegal-u17.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/21913_france-u17.jpg",
+            "time": "19:30",
+            "date": "13/12",
+            "blv": "BLV Xôi Gấc",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98828_ba71acd5_20261212.png?v=ba71acd5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-0780afb57f",
           "name": "Brighton vs Everton | 21:00 13/12",
           "type": "single",
@@ -1499,8 +1499,8 @@
           }
         },
         {
-          "id": "xc-289bca7151",
-          "name": "Mainz vs Freiburg | 21:30 13/12",
+          "id": "xc-c3fd7907dc",
+          "name": "Spain U17 vs Italy U17 | 23:00 13/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1514,15 +1514,15 @@
           ],
           "sources": [
             {
-              "id": "src-289bca7151",
+              "id": "src-c3fd7907dc",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-289bca7151",
-                  "name": "Mainz vs Freiburg",
+                  "id": "ct-c3fd7907dc",
+                  "name": "Spain U17 vs Italy U17",
                   "streams": [
                     {
-                      "id": "st-289bca7151",
+                      "id": "st-c3fd7907dc",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
@@ -1567,12 +1567,12 @@
             }
           ],
           "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Mainz",
-            "team_b": "Freiburg",
-            "logo_a": "https://apiv3.apifootball.com/badges/3939_mainz-05.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3962_freiburg.jpg",
-            "time": "21:30",
+            "league": "FIFA U17 World Cup",
+            "team_a": "Spain U17",
+            "team_b": "Italy U17",
+            "logo_a": "https://apiv3.apifootball.com/badges/23131_spain-u17.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8919_italy-u17.jpg",
+            "time": "23:00",
             "date": "13/12",
             "blv": "BLV Xôi Gấc",
             "is_live": false,
@@ -1585,7 +1585,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98319_8792eadd_20261212.png?v=8792eadd",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98829_e4c50240_20261212.png?v=e4c50240",
             "width": 1600,
             "height": 1200
           }
@@ -1666,8 +1666,8 @@
           }
         },
         {
-          "id": "xc-c798707d32",
-          "name": "Real Sociedad vs Getafe | 00:30 14/12",
+          "id": "xc-0c1a493f5c",
+          "name": "Werder Bremen vs Bayer Leverkusen | 01:30 14/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1681,15 +1681,15 @@
           ],
           "sources": [
             {
-              "id": "src-c798707d32",
+              "id": "src-0c1a493f5c",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-c798707d32",
-                  "name": "Real Sociedad vs Getafe",
+                  "id": "ct-0c1a493f5c",
+                  "name": "Werder Bremen vs Bayer Leverkusen",
                   "streams": [
                     {
-                      "id": "st-c798707d32",
+                      "id": "st-0c1a493f5c",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
@@ -1734,12 +1734,12 @@
             }
           ],
           "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Real Sociedad",
-            "team_b": "Getafe",
-            "logo_a": "https://apiv3.apifootball.com/badges/153_real-sociedad.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/7288_getafe.jpg",
-            "time": "00:30",
+            "league": "Bundesliga",
+            "team_a": "Werder Bremen",
+            "team_b": "Bayer Leverkusen",
+            "logo_a": "https://apiv3.apifootball.com/badges/3930_werder-bremen.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/143_bayer-leverkusen.jpg",
+            "time": "01:30",
             "date": "14/12",
             "blv": "BLV Xôi Gấc",
             "is_live": false,
@@ -1752,7 +1752,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98638_d682ce53_20261212.png?v=d682ce53",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98653_5c388e93_20261212.png?v=5c388e93",
             "width": 1600,
             "height": 1200
           }
