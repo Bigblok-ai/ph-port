@@ -1572,6 +1572,156 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "xc-9df46297a7",
+          "name": "Persik Kediri vs Persijap Jepara | 19:00 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-9df46297a7",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-9df46297a7",
+                  "name": "Persik Kediri vs Persijap Jepara",
+                  "streams": [
+                    {
+                      "id": "st-9df46297a7",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga 1",
+            "team_a": "Persik Kediri",
+            "team_b": "Persijap Jepara",
+            "logo_a": "https://apiv3.apifootball.com/badges/4725_persik-kediri.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8789_persijap.jpg",
+            "time": "19:00",
+            "date": "14/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98701_dc88f230_20261213.png?v=dc88f230",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-eff4a7c4d8",
+          "name": "Al-Sadd vs Al Rayyan | 23:00 14/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-eff4a7c4d8",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-eff4a7c4d8",
+                  "name": "Al-Sadd vs Al Rayyan",
+                  "streams": [
+                    {
+                      "id": "st-eff4a7c4d8",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Qatar Cup",
+            "team_a": "Al-Sadd",
+            "team_b": "Al Rayyan",
+            "logo_a": "https://apiv3.apifootball.com/badges/372_al-sadd.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/405_al-rayyan.jpg",
+            "time": "23:00",
+            "date": "14/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98748_4be83aca_20261213.png?v=4be83aca",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
