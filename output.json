@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-ab32cfa5f5",
-          "name": "Guadalajara Chivas vs Cruz Azul | 09:07 14/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-ab32cfa5f5",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-ab32cfa5f5",
-                  "name": "Guadalajara Chivas vs Cruz Azul",
-                  "streams": [
-                    {
-                      "id": "st-ab32cfa5f5",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Liga MX",
-            "team_a": "Guadalajara Chivas",
-            "team_b": "Cruz Azul",
-            "logo_a": "https://apiv3.apifootball.com/badges/5355_guadalajara.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/301_cruz-azul.jpg",
-            "time": "09:07",
-            "date": "14/12",
-            "blv": "BLV Khô Cay",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/98687_dfdf37ad_20261214.png?v=dfdf37ad",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-bb41a48408",
           "name": "PSIM Yogyakarta vs Arema FC | 15:30 14/12",
