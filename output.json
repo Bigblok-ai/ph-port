@@ -88,81 +88,6 @@
           }
         },
         {
-          "id": "xc-c5304d4903",
-          "name": "Manchester City vs Bradford City | 03:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c5304d4903",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-c5304d4903",
-                  "name": "Manchester City vs Bradford City",
-                  "streams": [
-                    {
-                      "id": "st-c5304d4903",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "League Cup",
-            "team_a": "Manchester City",
-            "team_b": "Bradford City",
-            "logo_a": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3060_bradford-city.jpg",
-            "time": "03:00",
-            "date": "16/12",
-            "blv": "BLV Khô Cóc",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 5,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99074_172b28cd_20261216.png?v=172b28cd",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-760146d62c",
           "name": "Antequera vs Villarreal | 03:00 16/12",
           "type": "single",
@@ -250,6 +175,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99075_1dfd7744_20261216.png?v=1dfd7744",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-c5304d4903",
+          "name": "Manchester City vs Bradford City | 03:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c5304d4903",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-c5304d4903",
+                  "name": "Manchester City vs Bradford City",
+                  "streams": [
+                    {
+                      "id": "st-c5304d4903",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "League Cup",
+            "team_a": "Manchester City",
+            "team_b": "Bradford City",
+            "logo_a": "https://apiv3.apifootball.com/badges/80_manchester-city.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3060_bradford-city.jpg",
+            "time": "03:00",
+            "date": "16/12",
+            "blv": "BLV Khô Cóc",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 5,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99074_172b28cd_20261216.png?v=172b28cd",
             "width": 1600,
             "height": 1200
           }
