@@ -572,6 +572,156 @@
           }
         },
         {
+          "id": "xc-6b0762526b",
+          "name": "Zaragoza vs Barcelona | 03:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6b0762526b",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-6b0762526b",
+                  "name": "Zaragoza vs Barcelona",
+                  "streams": [
+                    {
+                      "id": "st-6b0762526b",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Copa del Rey",
+            "team_a": "Zaragoza",
+            "team_b": "Barcelona",
+            "logo_a": "https://apiv3.apifootball.com/badges/7283_real-zaragoza.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
+            "time": "03:00",
+            "date": "16/12",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99077_40a89780_20261215.png?v=40a89780",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-ebc2a243a5",
+          "name": "Persija Jakarta vs Madura United | 15:30 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ebc2a243a5",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-ebc2a243a5",
+                  "name": "Persija Jakarta vs Madura United",
+                  "streams": [
+                    {
+                      "id": "st-ebc2a243a5",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga 1",
+            "team_a": "Persija Jakarta",
+            "team_b": "Madura United",
+            "logo_a": "https://apiv3.apifootball.com/badges/4721_persija.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/4720_madura-united.jpg",
+            "time": "15:30",
+            "date": "16/12",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99084_e6149ec0_20261215.png?v=e6149ec0",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-083e262c3b",
           "name": "Nam Dinh vs Bac Ninh | 18:00 16/12",
           "type": "single",
@@ -659,6 +809,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99094_31987558_20261215.png?v=31987558",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-6c163075ff",
+          "name": "Manila Digger vs Buriram | 18:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6c163075ff",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-6c163075ff",
+                  "name": "Manila Digger vs Buriram",
+                  "streams": [
+                    {
+                      "id": "st-6c163075ff",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ASEAN Club Championship",
+            "team_a": "Manila Digger",
+            "team_b": "Buriram",
+            "logo_a": "https://apiv3.apifootball.com/badges/31956_manila-digger.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7565_buriram-united.jpg",
+            "time": "18:00",
+            "date": "16/12",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99096_aff379e5_20261215.png?v=aff379e5",
             "width": 1600,
             "height": 1200
           }
@@ -826,6 +1051,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99247_c9bcb64f_20261215.png?v=c9bcb64f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-61c4b18a42",
+          "name": "Bayern Munich W vs Barcelona Women | 03:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-61c4b18a42",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-61c4b18a42",
+                  "name": "Bayern Munich W vs Barcelona Women",
+                  "streams": [
+                    {
+                      "id": "st-61c4b18a42",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "UEFA Women's Champions League",
+            "team_a": "Bayern Munich W",
+            "team_b": "Barcelona Women",
+            "logo_a": "https://apiv3.apifootball.com/badges/31_bayern-munchen-w.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/25_barcelona-w.jpg",
+            "time": "03:00",
+            "date": "17/12",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99252_904fcc1c_20261215.png?v=904fcc1c",
             "width": 1600,
             "height": 1200
           }
