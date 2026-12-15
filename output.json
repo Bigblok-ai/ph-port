@@ -88,6 +88,81 @@
           }
         },
         {
+          "id": "xc-5625617e5a",
+          "name": "Bologna vs Palermo | 03:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5625617e5a",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-5625617e5a",
+                  "name": "Bologna vs Palermo",
+                  "streams": [
+                    {
+                      "id": "st-5625617e5a",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-245e47f94f",
+                          "name": "Khầy Lương Khô",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Coppa Italia",
+            "team_a": "Bologna",
+            "team_b": "Palermo",
+            "logo_a": "https://apiv3.apifootball.com/badges/4983_bologna.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8264_palermo.jpg",
+            "time": "03:00",
+            "date": "16/12",
+            "blv": "Khầy Lương Khô",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99073_db55fd8d_20261216.png?v=db55fd8d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-c5304d4903",
           "name": "Manchester City vs Bradford City | 03:00 16/12",
           "type": "single",
@@ -163,8 +238,8 @@
           }
         },
         {
-          "id": "xc-5625617e5a",
-          "name": "Bologna vs Palermo | 03:00 16/12",
+          "id": "xc-6b0762526b",
+          "name": "Zaragoza vs Barcelona | 03:00 16/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -178,23 +253,23 @@
           ],
           "sources": [
             {
-              "id": "src-5625617e5a",
+              "id": "src-6b0762526b",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-5625617e5a",
-                  "name": "Bologna vs Palermo",
+                  "id": "ct-6b0762526b",
+                  "name": "Zaragoza vs Barcelona",
                   "streams": [
                     {
-                      "id": "st-5625617e5a",
+                      "id": "st-6b0762526b",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
-                          "id": "lnk-245e47f94f",
-                          "name": "Khầy Lương Khô",
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -214,14 +289,14 @@
             }
           ],
           "org_metadata": {
-            "league": "Coppa Italia",
-            "team_a": "Bologna",
-            "team_b": "Palermo",
-            "logo_a": "https://apiv3.apifootball.com/badges/4983_bologna.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/8264_palermo.jpg",
+            "league": "Copa del Rey",
+            "team_a": "Zaragoza",
+            "team_b": "Barcelona",
+            "logo_a": "https://apiv3.apifootball.com/badges/7283_real-zaragoza.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
             "time": "03:00",
             "date": "16/12",
-            "blv": "Khầy Lương Khô",
+            "blv": "BLV Tam Mao",
             "is_live": false,
             "cate_type": "football",
             "status": "scheduled",
@@ -232,7 +307,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99073_db55fd8d_20261216.png?v=db55fd8d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99077_40a89780_20261216.png?v=40a89780",
             "width": 1600,
             "height": 1200
           }
@@ -325,81 +400,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99075_1dfd7744_20261216.png?v=1dfd7744",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-6b0762526b",
-          "name": "Zaragoza vs Barcelona | 03:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6b0762526b",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-6b0762526b",
-                  "name": "Zaragoza vs Barcelona",
-                  "streams": [
-                    {
-                      "id": "st-6b0762526b",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Copa del Rey",
-            "team_a": "Zaragoza",
-            "team_b": "Barcelona",
-            "logo_a": "https://apiv3.apifootball.com/badges/7283_real-zaragoza.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
-            "time": "03:00",
-            "date": "16/12",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99077_40a89780_20261216.png?v=40a89780",
             "width": 1600,
             "height": 1200
           }
