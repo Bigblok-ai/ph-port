@@ -7,7 +7,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -255,30 +255,30 @@
           }
         },
         {
-          "id": "xc-901b40bf4a",
-          "name": "Arosa SC vs Atl. Madrid | 03:00 17/12",
+          "id": "xc-e02340ecc6",
+          "name": "PSM Makassar vs Garudayaksa | 15:30 17/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
           "labels": [
             {
-              "text": "● LIVE",
+              "text": "🕐 Sắp",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#ff4444"
+              "text_color": "#aaaaaa"
             }
           ],
           "sources": [
             {
-              "id": "src-901b40bf4a",
+              "id": "src-e02340ecc6",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-901b40bf4a",
-                  "name": "Arosa SC vs Atl. Madrid",
+                  "id": "ct-e02340ecc6",
+                  "name": "PSM Makassar vs Garudayaksa",
                   "streams": [
                     {
-                      "id": "st-901b40bf4a",
+                      "id": "st-e02340ecc6",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
@@ -306,25 +306,25 @@
             }
           ],
           "org_metadata": {
-            "league": "Copa del Rey",
-            "team_a": "Arosa SC",
-            "team_b": "Atl. Madrid",
-            "logo_a": "https://apiv3.apifootball.com/badges/6840_arosa.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/73_atletico-de-madrid.jpg",
-            "time": "03:00",
+            "league": "Liga 1",
+            "team_a": "PSM Makassar",
+            "team_b": "Garudayaksa",
+            "logo_a": "https://apiv3.apifootball.com/badges/445_psm-makassar.jpg",
+            "logo_b": "",
+            "time": "15:30",
             "date": "17/12",
             "blv": "BLV Khô Cay",
-            "is_live": true,
+            "is_live": false,
             "cate_type": "football",
-            "status": "live",
+            "status": "scheduled",
             "home_score": 0,
-            "away_score": 5
+            "away_score": 0
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99263_e90dca08_20261217.png?v=e90dca08",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99278_5b5cea37_20261217.png?v=5b5cea37",
             "width": 1600,
             "height": 1200
           }
@@ -357,27 +357,10 @@
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
                           "id": "lnk-30546710d8",
                           "name": "BLV Xôi Gấc 1",
                           "type": "hls",
-                          "default": false,
+                          "default": true,
                           "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
                           "request_headers": [
                             {
@@ -422,7 +405,7 @@
             "logo_b": "https://apiv3.apifootball.com/badges/473_ha-ni.jpg",
             "time": "17:00",
             "date": "17/12",
-            "blv": "BLV Khô Cay, BLV Xôi Gấc",
+            "blv": "BLV Xôi Gấc",
             "is_live": false,
             "cate_type": "football",
             "status": "scheduled",
@@ -1015,6 +998,81 @@
           }
         },
         {
+          "id": "xc-24839e12d7",
+          "name": "Al Hilal vs Abha | 23:00 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-24839e12d7",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-24839e12d7",
+                  "name": "Al Hilal vs Abha",
+                  "streams": [
+                    {
+                      "id": "st-24839e12d7",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Saudi League",
+            "team_a": "Al Hilal",
+            "team_b": "Abha",
+            "logo_a": "https://apiv3.apifootball.com/badges/366_al-hilal-fc.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/6332_abha.jpg",
+            "time": "23:00",
+            "date": "17/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99417_1ac75d06_20261217.png?v=1ac75d06",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-07ef8235c7",
           "name": "Ajax vs Getafe | 03:00 18/12",
           "type": "single",
@@ -1177,6 +1235,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99429_e153e26e_20261217.png?v=e153e26e",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-40772164eb",
+          "name": "Fleetwood vs Everton | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-40772164eb",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-40772164eb",
+                  "name": "Fleetwood vs Everton",
+                  "streams": [
+                    {
+                      "id": "st-40772164eb",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "League Cup",
+            "team_a": "Fleetwood",
+            "team_b": "Everton",
+            "logo_a": "https://apiv3.apifootball.com/badges/3120_fleetwood-town.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3073_everton.jpg",
+            "time": "03:00",
+            "date": "18/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99443_d76fa1d1_20261217.png?v=d76fa1d1",
             "width": 1600,
             "height": 1200
           }
