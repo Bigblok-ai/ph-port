@@ -13,6 +13,81 @@
       "enable_detail": false,
       "channels": [
         {
+          "id": "xc-6c163075ff",
+          "name": "Manila Digger vs Buriram | 18:00 16/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "● LIVE",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#ff4444"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6c163075ff",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-6c163075ff",
+                  "name": "Manila Digger vs Buriram",
+                  "streams": [
+                    {
+                      "id": "st-6c163075ff",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "ASEAN Club Championship",
+            "team_a": "Manila Digger",
+            "team_b": "Buriram",
+            "logo_a": "https://apiv3.apifootball.com/badges/31956_manila-digger.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7565_buriram-united.jpg",
+            "time": "18:00",
+            "date": "16/12",
+            "blv": "BLV Tam Mao",
+            "is_live": true,
+            "cate_type": "football",
+            "status": "live",
+            "home_score": 0,
+            "away_score": 1
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99096_aff379e5_20261216.png?v=aff379e5",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-db3f5556a3",
           "name": "Ho Chi Minh vs Kuching City FC | 18:00 16/12",
           "type": "single",
@@ -150,7 +225,7 @@
             "is_live": true,
             "cate_type": "football",
             "status": "live",
-            "home_score": 2,
+            "home_score": 3,
             "away_score": 1
           },
           "image": {
@@ -158,81 +233,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99095_77dcabab_20261216.png?v=77dcabab",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-6c163075ff",
-          "name": "Manila Digger vs Buriram | 18:00 16/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-6c163075ff",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-6c163075ff",
-                  "name": "Manila Digger vs Buriram",
-                  "streams": [
-                    {
-                      "id": "st-6c163075ff",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "ASEAN Club Championship",
-            "team_a": "Manila Digger",
-            "team_b": "Buriram",
-            "logo_a": "https://apiv3.apifootball.com/badges/31956_manila-digger.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/7565_buriram-united.jpg",
-            "time": "18:00",
-            "date": "16/12",
-            "blv": "BLV Tam Mao",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99096_aff379e5_20261216.png?v=aff379e5",
             "width": 1600,
             "height": 1200
           }
