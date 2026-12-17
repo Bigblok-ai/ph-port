@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá (1 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-836e51bfd4",
-          "name": "Shamal vs Shabab Al-Ahli Dubai | 23:00 17/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-836e51bfd4",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-836e51bfd4",
-                  "name": "Shamal vs Shabab Al-Ahli Dubai",
-                  "streams": [
-                    {
-                      "id": "st-836e51bfd4",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Qatar-UAE Super Cup",
-            "team_a": "Shamal",
-            "team_b": "Shabab Al-Ahli Dubai",
-            "logo_a": "https://apiv3.apifootball.com/badges/8583_al-shamal.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/364_shabab-al-ahli.jpg",
-            "time": "23:00",
-            "date": "17/12",
-            "blv": "BLV Khô Cá",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 4,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99341_a9f323c5_20261218.png?v=a9f323c5",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-24839e12d7",
           "name": "Al Hilal vs Abha | 23:00 17/12",
@@ -884,6 +809,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99456_451941da_20261218.png?v=451941da",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-41653fbde3",
+          "name": "Bali United vs PSIM Yogyakarta | 19:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-41653fbde3",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-41653fbde3",
+                  "name": "Bali United vs PSIM Yogyakarta",
+                  "streams": [
+                    {
+                      "id": "st-41653fbde3",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga 1",
+            "team_a": "Bali United",
+            "team_b": "PSIM Yogyakarta",
+            "logo_a": "https://apiv3.apifootball.com/badges/444_bali-united.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8804_psim-yogyakarta.jpg",
+            "time": "19:00",
+            "date": "18/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99463_bbe2c2bf_20261218.png?v=bbe2c2bf",
             "width": 1600,
             "height": 1200
           }
