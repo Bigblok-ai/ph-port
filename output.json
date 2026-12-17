@@ -589,6 +589,81 @@
           }
         },
         {
+          "id": "xc-5d2a491a93",
+          "name": "Cong An Ha Noi vs Hai Phong | 19:15 17/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5d2a491a93",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-5d2a491a93",
+                  "name": "Cong An Ha Noi vs Hai Phong",
+                  "streams": [
+                    {
+                      "id": "st-5d2a491a93",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V.League 1",
+            "team_a": "Cong An Ha Noi",
+            "team_b": "Hai Phong",
+            "logo_a": "https://apiv3.apifootball.com/badges/8045_cong-an-ha-ni.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8055_hi-phong.jpg",
+            "time": "19:15",
+            "date": "17/12",
+            "blv": "BLV Khô Cóc",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99304_afc21e16_20261217.png?v=afc21e16",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-301663af69",
           "name": "Qarabag vs Kapaz | 21:30 17/12",
           "type": "single",
@@ -1218,6 +1293,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99443_d76fa1d1_20261217.png?v=d76fa1d1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-5e5c68a0c1",
+          "name": "Real Avila vs Real Madrid | 03:00 18/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-5e5c68a0c1",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-5e5c68a0c1",
+                  "name": "Real Avila vs Real Madrid",
+                  "streams": [
+                    {
+                      "id": "st-5e5c68a0c1",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-484b46424a",
+                          "name": "BLV Khô Cóc",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Copa del Rey",
+            "team_a": "Real Avila",
+            "team_b": "Real Madrid",
+            "logo_a": "https://apiv3.apifootball.com/badges/7107_real-avila.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/76_real-madrid.jpg",
+            "time": "03:00",
+            "date": "18/12",
+            "blv": "BLV Khô Cóc",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/99445_6c30d684_20261217.png?v=6c30d684",
             "width": 1600,
             "height": 1200
           }
