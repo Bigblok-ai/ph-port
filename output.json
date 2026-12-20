@@ -889,6 +889,81 @@
           }
         },
         {
+          "id": "xc-bc1c79f73c",
+          "name": "Univ. Craiova vs Otelul | 07:00 22/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bc1c79f73c",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-bc1c79f73c",
+                  "name": "Univ. Craiova vs Otelul",
+                  "streams": [
+                    {
+                      "id": "st-bc1c79f73c",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga I",
+            "team_a": "Univ. Craiova",
+            "team_b": "Otelul",
+            "logo_a": "https://apiv3.apifootball.com/badges/6187_universitatea-craiova.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/6085_oelul-galai.jpg",
+            "time": "07:00",
+            "date": "22/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101500_20c33584_20261221.png?v=20c33584",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-4a6eee05af",
           "name": "Famalicao vs FC Porto | 09:45 22/12",
           "type": "single",
