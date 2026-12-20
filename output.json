@@ -13,323 +13,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "xc-acc831fb05",
-          "name": "Getafe vs Levante | 00:30 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-acc831fb05",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-acc831fb05",
-                  "name": "Getafe vs Levante",
-                  "streams": [
-                    {
-                      "id": "st-acc831fb05",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Getafe",
-            "team_b": "Levante",
-            "logo_a": "https://apiv3.apifootball.com/badges/7288_getafe.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
-            "time": "00:30",
-            "date": "21/12",
-            "blv": "BLV Khô Cay",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101291_acf2b794_20261221.png?v=acf2b794",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-fba96c3477",
-          "name": "Schalke vs B. Monchengladbach | 01:30 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-fba96c3477",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-fba96c3477",
-                  "name": "Schalke vs B. Monchengladbach",
-                  "streams": [
-                    {
-                      "id": "st-fba96c3477",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Bundesliga",
-            "team_a": "Schalke",
-            "team_b": "B. Monchengladbach",
-            "logo_a": "https://apiv3.apifootball.com/badges/3931_schalke-04.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/77_borussia-mgladbach.jpg",
-            "time": "01:30",
-            "date": "21/12",
-            "blv": "BLV Khô Cá",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101307_ad611930_20261221.png?v=ad611930",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-965eb4ec3e",
-          "name": "Atalanta vs Napoli | 02:45 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-965eb4ec3e",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-965eb4ec3e",
-                  "name": "Atalanta vs Napoli",
-                  "streams": [
-                    {
-                      "id": "st-965eb4ec3e",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-30546710d8",
-                          "name": "BLV Xôi Gấc 1",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        },
-                        {
-                          "id": "lnk-f6cba213a8",
-                          "name": "BLV Xôi Gấc 2",
-                          "type": "httpflv",
-                          "default": false,
-                          "url": "https://live.khoga.space/live/livehub11.flv",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Serie A",
-            "team_a": "Atalanta",
-            "team_b": "Napoli",
-            "logo_a": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/152_napoli.jpg",
-            "time": "02:45",
-            "date": "21/12",
-            "blv": "BLV Xôi Gấc",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101315_b48b6731_20261221.png?v=b48b6731",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-d653a7d4e3",
-          "name": "Dep. A Coruna vs Real Madrid | 03:00 21/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-d653a7d4e3",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-d653a7d4e3",
-                  "name": "Dep. A Coruna vs Real Madrid",
-                  "streams": [
-                    {
-                      "id": "st-d653a7d4e3",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-245e47f94f",
-                          "name": "Khầy Lương Khô",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Dep. A Coruna",
-            "team_b": "Real Madrid",
-            "logo_a": "https://apiv3.apifootball.com/badges/7200_deportivo-de-la-coruna.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/76_real-madrid.jpg",
-            "time": "03:00",
-            "date": "21/12",
-            "blv": "Khầy Lương Khô",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101316_18fff323_20261221.png?v=18fff323",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-0e698a62f6",
           "name": "Celta Vigo vs Atl. Madrid | 04:15 21/12",
           "type": "single",
@@ -739,8 +422,325 @@
           }
         },
         {
+          "id": "xc-acc831fb05",
+          "name": "Getafe vs Levante | 06:30 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-acc831fb05",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-acc831fb05",
+                  "name": "Getafe vs Levante",
+                  "streams": [
+                    {
+                      "id": "st-acc831fb05",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Getafe",
+            "team_b": "Levante",
+            "logo_a": "https://apiv3.apifootball.com/badges/7288_getafe.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
+            "time": "06:30",
+            "date": "21/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101291_acf2b794_20261221.png?v=acf2b794",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-fba96c3477",
+          "name": "Schalke vs B. Monchengladbach | 07:30 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-fba96c3477",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-fba96c3477",
+                  "name": "Schalke vs B. Monchengladbach",
+                  "streams": [
+                    {
+                      "id": "st-fba96c3477",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Bundesliga",
+            "team_a": "Schalke",
+            "team_b": "B. Monchengladbach",
+            "logo_a": "https://apiv3.apifootball.com/badges/3931_schalke-04.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/77_borussia-mgladbach.jpg",
+            "time": "07:30",
+            "date": "21/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101307_ad611930_20261221.png?v=ad611930",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-965eb4ec3e",
+          "name": "Atalanta vs Napoli | 08:45 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-965eb4ec3e",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-965eb4ec3e",
+                  "name": "Atalanta vs Napoli",
+                  "streams": [
+                    {
+                      "id": "st-965eb4ec3e",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-30546710d8",
+                          "name": "BLV Xôi Gấc 1",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_5e3f2549e4/index.m3u8?token=pCk_XLBJTDboKaC3LME17XPjU4pgaPXEOkc_CroCj0U&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "lnk-f6cba213a8",
+                          "name": "BLV Xôi Gấc 2",
+                          "type": "httpflv",
+                          "default": false,
+                          "url": "https://live.khoga.space/live/livehub11.flv",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Serie A",
+            "team_a": "Atalanta",
+            "team_b": "Napoli",
+            "logo_a": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/152_napoli.jpg",
+            "time": "08:45",
+            "date": "21/12",
+            "blv": "BLV Xôi Gấc",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101315_b48b6731_20261221.png?v=b48b6731",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-d653a7d4e3",
+          "name": "Dep. A Coruna vs Real Madrid | 09:00 21/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d653a7d4e3",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-d653a7d4e3",
+                  "name": "Dep. A Coruna vs Real Madrid",
+                  "streams": [
+                    {
+                      "id": "st-d653a7d4e3",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-245e47f94f",
+                          "name": "Khầy Lương Khô",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Dep. A Coruna",
+            "team_b": "Real Madrid",
+            "logo_a": "https://apiv3.apifootball.com/badges/7200_deportivo-de-la-coruna.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/76_real-madrid.jpg",
+            "time": "09:00",
+            "date": "21/12",
+            "blv": "Khầy Lương Khô",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/101316_18fff323_20261221.png?v=18fff323",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-6cab10cf79",
-          "name": "Macarthur FC vs Central Coast Mariners | 15:00 21/12",
+          "name": "Macarthur FC vs Central Coast Mariners | 21:00 21/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -795,7 +795,7 @@
             "team_b": "Central Coast Mariners",
             "logo_a": "https://apiv3.apifootball.com/badges/1053_macarthur-fc.jpg",
             "logo_b": "https://apiv3.apifootball.com/badges/1050_central-coast-mariners.jpg",
-            "time": "15:00",
+            "time": "21:00",
             "date": "21/12",
             "blv": "BLV Tam Mao",
             "is_live": false,
@@ -815,7 +815,7 @@
         },
         {
           "id": "xc-599201e196",
-          "name": "Isenmulang Kalteng vs PSM Makassar | 15:30 21/12",
+          "name": "Isenmulang Kalteng vs PSM Makassar | 21:30 21/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -870,7 +870,7 @@
             "team_b": "PSM Makassar",
             "logo_a": "https://apiv3.apifootball.com/badges/37768_adhyaksa.jpg",
             "logo_b": "https://apiv3.apifootball.com/badges/445_psm-makassar.jpg",
-            "time": "15:30",
+            "time": "21:30",
             "date": "21/12",
             "blv": "BLV Khô Cay",
             "is_live": false,
@@ -890,7 +890,7 @@
         },
         {
           "id": "xc-d6a52c0e94",
-          "name": "Imisli FK vs Sabah Baku | 17:30 21/12",
+          "name": "Imisli FK vs Sabah Baku | 23:30 21/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -945,7 +945,7 @@
             "team_b": "Sabah Baku",
             "logo_a": "https://apiv3.apifootball.com/badges/18285_mili.jpg",
             "logo_b": "https://apiv3.apifootball.com/badges/1305_sabah.jpg",
-            "time": "17:30",
+            "time": "23:30",
             "date": "21/12",
             "blv": "BLV Khô Cá",
             "is_live": false,
@@ -965,7 +965,7 @@
         },
         {
           "id": "xc-ee22b2f4c5",
-          "name": "Bac Ninh vs Thanh Hoa | 18:00 21/12",
+          "name": "Bac Ninh vs Thanh Hoa | 00:00 22/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1037,8 +1037,8 @@
             "team_b": "Thanh Hoa",
             "logo_a": "https://xoiche.live/media/teams/logos/1793294995035109175_73ac892c.png",
             "logo_b": "https://apiv3.apifootball.com/badges/8061_thanh-hoa.jpg",
-            "time": "18:00",
-            "date": "21/12",
+            "time": "00:00",
+            "date": "22/12",
             "blv": "BLV Xôi Gấc",
             "is_live": false,
             "cate_type": "football",
@@ -1057,7 +1057,7 @@
         },
         {
           "id": "xc-3d25b59946",
-          "name": "Hai Phong vs Ho Chi Minh | 18:00 21/12",
+          "name": "Hai Phong vs Ho Chi Minh | 00:00 22/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1129,8 +1129,8 @@
             "team_b": "Ho Chi Minh",
             "logo_a": "https://apiv3.apifootball.com/badges/8055_hi-phong.jpg",
             "logo_b": "https://apiv3.apifootball.com/badges/438_cong-an-h-chi-minh.jpg",
-            "time": "18:00",
-            "date": "21/12",
+            "time": "00:00",
+            "date": "22/12",
             "blv": "BLV Khô Mật",
             "is_live": false,
             "cate_type": "football",
@@ -1149,7 +1149,7 @@
         },
         {
           "id": "xc-7fe3f39a02",
-          "name": "Hanoi FC vs Nam Dinh | 19:15 21/12",
+          "name": "Hanoi FC vs Nam Dinh | 01:15 22/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1204,8 +1204,8 @@
             "team_b": "Nam Dinh",
             "logo_a": "https://apiv3.apifootball.com/badges/473_ha-ni.jpg",
             "logo_b": "https://apiv3.apifootball.com/badges/8060_nam-nh.jpg",
-            "time": "19:15",
-            "date": "21/12",
+            "time": "01:15",
+            "date": "22/12",
             "blv": "BLV Khô Cay",
             "is_live": false,
             "cate_type": "football",
@@ -1224,7 +1224,7 @@
         },
         {
           "id": "xc-4a6eee05af",
-          "name": "Famalicao vs FC Porto | 03:45 22/12",
+          "name": "Famalicao vs FC Porto | 09:45 22/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1296,7 +1296,7 @@
             "team_b": "FC Porto",
             "logo_a": "https://apiv3.apifootball.com/badges/6008_famalicao.jpg",
             "logo_b": "https://apiv3.apifootball.com/badges/81_porto.jpg",
-            "time": "03:45",
+            "time": "09:45",
             "date": "22/12",
             "blv": "BLV Xôi Gấc",
             "is_live": false,
