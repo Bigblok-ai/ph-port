@@ -180,6 +180,81 @@
           }
         },
         {
+          "id": "xc-1eefb0fbd7",
+          "name": "Java United vs Dewa United | 15:30 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1eefb0fbd7",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-1eefb0fbd7",
+                  "name": "Java United vs Dewa United",
+                  "streams": [
+                    {
+                      "id": "st-1eefb0fbd7",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Liga 1",
+            "team_a": "Java United",
+            "team_b": "Dewa United",
+            "logo_a": "https://apiv3.apifootball.com/badges/33228_malut-united.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/21934_dewa-united.jpg",
+            "time": "15:30",
+            "date": "26/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102134_7d1f438f_20261225.png?v=7d1f438f",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-87e39bd029",
           "name": "WS Wanderers vs Newcastle Jets | 15:40 26/12",
           "type": "single",
@@ -250,6 +325,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102138_807d4163_20261225.png?v=807d4163",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-7868a05184",
+          "name": "Ho Chi Minh vs Truong Tuoi Dong Nai | 19:15 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-7868a05184",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-7868a05184",
+                  "name": "Ho Chi Minh vs Truong Tuoi Dong Nai",
+                  "streams": [
+                    {
+                      "id": "st-7868a05184",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "V.League 1",
+            "team_a": "Ho Chi Minh",
+            "team_b": "Truong Tuoi Dong Nai",
+            "logo_a": "https://apiv3.apifootball.com/badges/438_cong-an-h-chi-minh.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/8049_trng-ti-ng-nai.jpg",
+            "time": "19:15",
+            "date": "26/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102154_c4fdeb55_20261225.png?v=c4fdeb55",
             "width": 1600,
             "height": 1200
           }
@@ -497,6 +647,81 @@
           }
         },
         {
+          "id": "xc-bf56a4be1b",
+          "name": "Fulham vs Brighton | 22:00 26/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-bf56a4be1b",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-bf56a4be1b",
+                  "name": "Fulham vs Brighton",
+                  "streams": [
+                    {
+                      "id": "st-bf56a4be1b",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Premier League",
+            "team_a": "Fulham",
+            "team_b": "Brighton",
+            "logo_a": "https://apiv3.apifootball.com/badges/3085_fulham.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3079_brighton--hove-albion.jpg",
+            "time": "22:00",
+            "date": "26/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102333_65f850d6_20261225.png?v=65f850d6",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-8d5e46b64d",
           "name": "Tottenham vs Bournemouth | 22:00 26/12",
           "type": "single",
@@ -572,6 +797,81 @@
           }
         },
         {
+          "id": "xc-47194c670a",
+          "name": "Leuven vs Westerlo | 00:15 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-47194c670a",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-47194c670a",
+                  "name": "Leuven vs Westerlo",
+                  "streams": [
+                    {
+                      "id": "st-47194c670a",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "First Division A",
+            "team_a": "Leuven",
+            "team_b": "Westerlo",
+            "logo_a": "https://apiv3.apifootball.com/badges/1362_oh-leuven.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/1379_westerlo.jpg",
+            "time": "00:15",
+            "date": "27/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102505_d813cec1_20261225.png?v=d813cec1",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-c61a75dc8d",
           "name": "Hull vs Liverpool | 00:30 27/12",
           "type": "single",
@@ -642,6 +942,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102506_4e54c241_20261225.png?v=4e54c241",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-75341373eb",
+          "name": "St. Liege vs Royale Union SG | 02:45 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-75341373eb",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-75341373eb",
+                  "name": "St. Liege vs Royale Union SG",
+                  "streams": [
+                    {
+                      "id": "st-75341373eb",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "First Division A",
+            "team_a": "St. Liege",
+            "team_b": "Royale Union SG",
+            "logo_a": "https://apiv3.apifootball.com/badges/148_standard-liege.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/1373_union-saint-gilloise.jpg",
+            "time": "02:45",
+            "date": "27/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102512_f5825825_20261225.png?v=f5825825",
             "width": 1600,
             "height": 1200
           }
