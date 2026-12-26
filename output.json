@@ -7,7 +7,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -88,81 +88,6 @@
           }
         },
         {
-          "id": "xc-1eefb0fbd7",
-          "name": "Java United vs Dewa United | 15:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1eefb0fbd7",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-1eefb0fbd7",
-                  "name": "Java United vs Dewa United",
-                  "streams": [
-                    {
-                      "id": "st-1eefb0fbd7",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Liga 1",
-            "team_a": "Java United",
-            "team_b": "Dewa United",
-            "logo_a": "https://apiv3.apifootball.com/badges/33228_malut-united.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/21934_dewa-united.jpg",
-            "time": "15:30",
-            "date": "26/12",
-            "blv": "BLV Khô Cá",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 5
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102134_7d1f438f_20261226.png?v=7d1f438f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-87e39bd029",
           "name": "WS Wanderers vs Newcastle Jets | 15:40 26/12",
           "type": "single",
@@ -225,7 +150,7 @@
             "is_live": true,
             "cate_type": "football",
             "status": "live",
-            "home_score": 3,
+            "home_score": 4,
             "away_score": 2
           },
           "image": {
