@@ -7,161 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (2 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-3092e713da",
-          "name": "Sheffield Utd vs Middlesbrough | 19:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-3092e713da",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-3092e713da",
-                  "name": "Sheffield Utd vs Middlesbrough",
-                  "streams": [
-                    {
-                      "id": "st-3092e713da",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Championship",
-            "team_a": "Sheffield Utd",
-            "team_b": "Middlesbrough",
-            "logo_a": "https://apiv3.apifootball.com/badges/3074_sheffield-united.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3425_middlesbrough.jpg",
-            "time": "19:30",
-            "date": "26/12",
-            "blv": "BLV Tam Mao",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 1,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102161_7217bd70_20261226.png?v=7217bd70",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-e14c488d0d",
-          "name": "Aston Villa vs Leeds | 19:30 26/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e14c488d0d",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-e14c488d0d",
-                  "name": "Aston Villa vs Leeds",
-                  "streams": [
-                    {
-                      "id": "st-e14c488d0d",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Aston Villa",
-            "team_b": "Leeds",
-            "logo_a": "https://apiv3.apifootball.com/badges/3088_aston-villa.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3103_leeds-united.jpg",
-            "time": "19:30",
-            "date": "26/12",
-            "blv": "BLV Khô Cóc",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102162_2945ed3e_20261226.png?v=2945ed3e",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-bf56a4be1b",
           "name": "Fulham vs Brighton | 22:00 26/12",
@@ -850,6 +700,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102514_6bac58cf_20261226.png?v=6bac58cf",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-88122a35e0",
+          "name": "Kashiwa Reysol vs Gamba Osaka | 11:10 27/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-88122a35e0",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-88122a35e0",
+                  "name": "Kashiwa Reysol vs Gamba Osaka",
+                  "streams": [
+                    {
+                      "id": "st-88122a35e0",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7c41928534",
+                          "name": "BLV Khô Bún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Emperor Cup",
+            "team_a": "Kashiwa Reysol",
+            "team_b": "Gamba Osaka",
+            "logo_a": "https://apiv3.apifootball.com/badges/5055_kashiwa-reysol.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/411_gamba-osaka.jpg",
+            "time": "11:10",
+            "date": "27/12",
+            "blv": "BLV Khô Bún",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102655_d4e9efdf_20261226.png?v=d4e9efdf",
             "width": 1600,
             "height": 1200
           }
