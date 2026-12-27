@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (4 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-7feede00c5",
-          "name": "Al Nassr vs Al Wasl | 23:00 27/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7feede00c5",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-7feede00c5",
-                  "name": "Al Nassr vs Al Wasl",
-                  "streams": [
-                    {
-                      "id": "st-7feede00c5",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-245e47f94f",
-                          "name": "Khầy Lương Khô",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "AFC Champions League Elite",
-            "team_a": "Al Nassr",
-            "team_b": "Al Wasl",
-            "logo_a": "https://apiv3.apifootball.com/badges/371_al-nassr.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/7828_al-wasl.jpg",
-            "time": "23:00",
-            "date": "27/12",
-            "blv": "Khầy Lương Khô",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/54530_3928c914_20261228.png?v=3928c914",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-f668a1cb94",
           "name": "Manchester Utd vs Nottingham | 23:30 27/12",
@@ -308,6 +233,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102668_aee946ec_20261228.png?v=aee946ec",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-ce3c15b074",
+          "name": "Sampdoria vs Verona | 01:30 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ce3c15b074",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-ce3c15b074",
+                  "name": "Sampdoria vs Verona",
+                  "streams": [
+                    {
+                      "id": "st-ce3c15b074",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-245e47f94f",
+                          "name": "Khầy Lương Khô",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Serie B",
+            "team_a": "Sampdoria",
+            "team_b": "Verona",
+            "logo_a": "https://apiv3.apifootball.com/badges/4985_sampdoria.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/4982_hellas-verona.jpg",
+            "time": "01:30",
+            "date": "28/12",
+            "blv": "Khầy Lương Khô",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102675_65fffe01_20261228.png?v=65fffe01",
             "width": 1600,
             "height": 1200
           }
@@ -705,6 +705,81 @@
           }
         },
         {
+          "id": "xc-1e1430c902",
+          "name": "El Gouna vs Ghazl El Mahallah | 22:00 28/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1e1430c902",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-1e1430c902",
+                  "name": "El Gouna vs Ghazl El Mahallah",
+                  "streams": [
+                    {
+                      "id": "st-1e1430c902",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-245e47f94f",
+                          "name": "Khầy Lương Khô",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Premier League",
+            "team_a": "El Gouna",
+            "team_b": "Ghazl El Mahallah",
+            "logo_a": "https://apiv3.apifootball.com/badges/2768_el-gouna.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/2767_ghazl-el-mehalla.jpg",
+            "time": "22:00",
+            "date": "28/12",
+            "blv": "Khầy Lương Khô",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102754_36960563_20261228.png?v=36960563",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-d79bd2016b",
           "name": "Arab Contractors vs Abu Qir Semad | 22:00 28/12",
           "type": "single",
@@ -942,6 +1017,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102768_31ebf51a_20261228.png?v=31ebf51a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-3a598b6696",
+          "name": "Al Ahly vs Al Ittihad | 01:00 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3a598b6696",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-3a598b6696",
+                  "name": "Al Ahly vs Al Ittihad",
+                  "streams": [
+                    {
+                      "id": "st-3a598b6696",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-245e47f94f",
+                          "name": "Khầy Lương Khô",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_f64016ed85/index.m3u8?token=2zFHBLZ7ZQ-fbhTLWfwNITX5zZlxj49JwHBeBRcyALM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Premier League",
+            "team_a": "Al Ahly",
+            "team_b": "Al Ittihad",
+            "logo_a": "https://apiv3.apifootball.com/badges/585_al-ahly.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/2762_al-ittihad.jpg",
+            "time": "01:00",
+            "date": "29/12",
+            "blv": "Khầy Lương Khô",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102819_75a4f357_20261228.png?v=75a4f357",
             "width": 1600,
             "height": 1200
           }
