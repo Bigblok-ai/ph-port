@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (1 LIVE)",
+      "name": "⚽ Bóng Đá",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-24188e3ca3",
-          "name": "FC Porto vs Nacional | 03:45 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-24188e3ca3",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-24188e3ca3",
-                  "name": "FC Porto vs Nacional",
-                  "streams": [
-                    {
-                      "id": "st-24188e3ca3",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7c41928534",
-                          "name": "BLV Khô Bún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Primeira Liga",
-            "team_a": "FC Porto",
-            "team_b": "Nacional",
-            "logo_a": "https://apiv3.apifootball.com/badges/81_porto.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/5999_nacional.jpg",
-            "time": "03:45",
-            "date": "29/12",
-            "blv": "BLV Khô Bún",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 3,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102823_ad96c80f_20261229.png?v=ad96c80f",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-1b1870c5c1",
           "name": "Melbourne Victory vs Wellington Phoenix | 15:45 29/12",
