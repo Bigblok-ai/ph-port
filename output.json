@@ -870,6 +870,156 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "xc-6268570838",
+          "name": "Gil Vicente vs Arouca | 01:45 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-6268570838",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-6268570838",
+                  "name": "Gil Vicente vs Arouca",
+                  "streams": [
+                    {
+                      "id": "st-6268570838",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Primeira Liga",
+            "team_a": "Gil Vicente",
+            "team_b": "Arouca",
+            "logo_a": "https://apiv3.apifootball.com/badges/5996_gil-vicente.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/6009_arouca.jpg",
+            "time": "01:45",
+            "date": "29/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102822_3e83c6d3_20261228.png?v=3e83c6d3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-c9eb4f7310",
+          "name": "United FC vs Khorfakkan | 19:55 29/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-c9eb4f7310",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-c9eb4f7310",
+                  "name": "United FC vs Khorfakkan",
+                  "streams": [
+                    {
+                      "id": "st-c9eb4f7310",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Pro League",
+            "team_a": "United FC",
+            "team_b": "Khorfakkan",
+            "logo_a": "https://apiv3.apifootball.com/badges/33003_dubai-united.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7830_khorfakkan.jpg",
+            "time": "19:55",
+            "date": "29/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/56191_5bce17ec_20261228.png?v=5bce17ec",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
