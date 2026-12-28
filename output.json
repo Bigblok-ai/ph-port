@@ -13,8 +13,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "xc-23de2d15c0",
-          "name": "Lễ Trao Giải vs Quả Bóng Vàng 2026 | 22:00 28/12",
+          "id": "xc-64ebfe1bc1",
+          "name": "Al Qanah vs Petrojet | 01:00 29/12",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -28,23 +28,23 @@
           ],
           "sources": [
             {
-              "id": "src-23de2d15c0",
+              "id": "src-64ebfe1bc1",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-23de2d15c0",
-                  "name": "Lễ Trao Giải vs Quả Bóng Vàng 2026",
+                  "id": "ct-64ebfe1bc1",
+                  "name": "Al Qanah vs Petrojet",
                   "streams": [
                     {
-                      "id": "st-23de2d15c0",
+                      "id": "st-64ebfe1bc1",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
                           "type": "hls",
                           "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
                           "request_headers": [
                             {
                               "key": "Referer",
@@ -64,14 +64,14 @@
             }
           ],
           "org_metadata": {
-            "league": "Bình luận Quả Bóng Vàng Dubai 2026",
-            "team_a": "Lễ Trao Giải",
-            "team_b": "Quả Bóng Vàng 2026",
-            "logo_a": "https://xoiche.live/media/matches/ballon_dor_2024.jpg",
-            "logo_b": "https://xoiche.live/media/teams/logos/1793010864218896327_d9299e20.png",
-            "time": "22:00",
-            "date": "28/12",
-            "blv": "BLV Khô Cóc",
+            "league": "Premier League",
+            "team_a": "Al Qanah",
+            "team_b": "Petrojet",
+            "logo_a": "https://apiv3.apifootball.com/badges/9873_el-qanah-fc.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/9866_petrojet.jpg",
+            "time": "01:00",
+            "date": "29/12",
+            "blv": "BLV Tam Mao",
             "is_live": true,
             "cate_type": "football",
             "status": "live",
@@ -82,7 +82,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103228_21efb55a_20261229.png?v=21efb55a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102818_05236da8_20261229.png?v=05236da8",
             "width": 1600,
             "height": 1200
           }
@@ -158,81 +158,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102817_b635bddc_20261229.png?v=b635bddc",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-64ebfe1bc1",
-          "name": "Al Qanah vs Petrojet | 01:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-64ebfe1bc1",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-64ebfe1bc1",
-                  "name": "Al Qanah vs Petrojet",
-                  "streams": [
-                    {
-                      "id": "st-64ebfe1bc1",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Al Qanah",
-            "team_b": "Petrojet",
-            "logo_a": "https://apiv3.apifootball.com/badges/9873_el-qanah-fc.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/9866_petrojet.jpg",
-            "time": "01:00",
-            "date": "29/12",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102818_05236da8_20261229.png?v=05236da8",
             "width": 1600,
             "height": 1200
           }
