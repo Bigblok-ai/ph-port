@@ -13,81 +13,6 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "xc-e544dc4c69",
-          "name": "Maritimo vs Braga | 01:00 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-e544dc4c69",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-e544dc4c69",
-                  "name": "Maritimo vs Braga",
-                  "streams": [
-                    {
-                      "id": "st-e544dc4c69",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7c41928534",
-                          "name": "BLV Khô Bún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Primeira Liga",
-            "team_a": "Maritimo",
-            "team_b": "Braga",
-            "logo_a": "https://apiv3.apifootball.com/badges/5995_maritimo.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/156_sporting-braga.jpg",
-            "time": "01:00",
-            "date": "29/12",
-            "blv": "BLV Khô Bún",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102817_b635bddc_20261229.png?v=b635bddc",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-6268570838",
           "name": "Gil Vicente vs Arouca | 01:45 29/12",
           "type": "single",
@@ -170,10 +95,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -222,9 +147,9 @@
             "time": "03:45",
             "date": "29/12",
             "blv": "BLV Khô Bún",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
