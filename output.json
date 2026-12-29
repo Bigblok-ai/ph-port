@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-898a0e4688",
-          "name": "Casa Pia vs Famalicao | 01:45 30/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-898a0e4688",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-898a0e4688",
-                  "name": "Casa Pia vs Famalicao",
-                  "streams": [
-                    {
-                      "id": "st-898a0e4688",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7c41928534",
-                          "name": "BLV Khô Bún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Primeira Liga",
-            "team_a": "Casa Pia",
-            "team_b": "Famalicao",
-            "logo_a": "https://apiv3.apifootball.com/badges/6018_casa-pia.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/6008_famalicao.jpg",
-            "time": "01:45",
-            "date": "30/12",
-            "blv": "BLV Khô Bún",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 2
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102934_9a59ab24_20261230.png?v=9a59ab24",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-673e1e6d83",
           "name": "Hull vs Leeds | 02:30 30/12",
