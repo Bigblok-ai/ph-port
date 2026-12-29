@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (3 LIVE)",
+      "name": "⚽ Bóng Đá (2 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-c9eb4f7310",
-          "name": "United FC vs Khorfakkan | 19:55 29/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-c9eb4f7310",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-c9eb4f7310",
-                  "name": "United FC vs Khorfakkan",
-                  "streams": [
-                    {
-                      "id": "st-c9eb4f7310",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Pro League",
-            "team_a": "United FC",
-            "team_b": "Khorfakkan",
-            "logo_a": "https://apiv3.apifootball.com/badges/33003_dubai-united.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/7830_khorfakkan.jpg",
-            "time": "19:55",
-            "date": "29/12",
-            "blv": "BLV Khô Cay",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/56191_5bce17ec_20261229.png?v=5bce17ec",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-d59d2d58d8",
           "name": "Wadi Degla vs Asyut Petroleum | 22:00 29/12",
@@ -400,6 +325,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/55792_d98eee71_20261229.png?v=d98eee71",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-3a66cb7795",
+          "name": "Wrexham vs Blackburn | 01:00 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-3a66cb7795",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-3a66cb7795",
+                  "name": "Wrexham vs Blackburn",
+                  "streams": [
+                    {
+                      "id": "st-3a66cb7795",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Championship",
+            "team_a": "Wrexham",
+            "team_b": "Blackburn",
+            "logo_a": "https://apiv3.apifootball.com/badges/2954_wrexham.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3096_blackburn-rovers.jpg",
+            "time": "01:00",
+            "date": "30/12",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/102931_4af9cf54_20261229.png?v=4af9cf54",
             "width": 1600,
             "height": 1200
           }
@@ -1259,6 +1259,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/56298_1c53d8b8_20261229.png?v=1c53d8b8",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-ca157d1a13",
+          "name": "Al Wahda vs Hatta | 19:55 30/12",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ca157d1a13",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-ca157d1a13",
+                  "name": "Al Wahda vs Hatta",
+                  "streams": [
+                    {
+                      "id": "st-ca157d1a13",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Pro League",
+            "team_a": "Al Wahda",
+            "team_b": "Hatta",
+            "logo_a": "https://apiv3.apifootball.com/badges/393_al-wahda.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/7834_hatta.jpg",
+            "time": "19:55",
+            "date": "30/12",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/59200_95da35f1_20261229.png?v=95da35f1",
             "width": 1600,
             "height": 1200
           }
