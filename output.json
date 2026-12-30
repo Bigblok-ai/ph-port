@@ -7,86 +7,11 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (5 LIVE)",
+      "name": "⚽ Bóng Đá (3 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
       "channels": [
-        {
-          "id": "xc-1d401ffcbd",
-          "name": "Coventry vs Brentford | 02:30 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-1d401ffcbd",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-1d401ffcbd",
-                  "name": "Coventry vs Brentford",
-                  "streams": [
-                    {
-                      "id": "st-1d401ffcbd",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7c41928534",
-                          "name": "BLV Khô Bún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Coventry",
-            "team_b": "Brentford",
-            "logo_a": "https://apiv3.apifootball.com/badges/3094_coventry-city.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3086_brentford.jpg",
-            "time": "02:30",
-            "date": "31/12",
-            "blv": "BLV Khô Bún",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 1,
-            "away_score": 3
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103107_31c3cfba_20261231.png?v=31c3cfba",
-            "width": 1600,
-            "height": 1200
-          }
-        },
         {
           "id": "xc-a1b9fdf3cc",
           "name": "Crystal Palace vs Bournemouth | 02:30 31/12",
@@ -151,88 +76,13 @@
             "cate_type": "football",
             "status": "live",
             "home_score": 0,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103108_6e235cb6_20261231.png?v=6e235cb6",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-265ee80d4a",
-          "name": "Newcastle vs Nottingham | 02:30 31/12",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-265ee80d4a",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-265ee80d4a",
-                  "name": "Newcastle vs Nottingham",
-                  "streams": [
-                    {
-                      "id": "st-265ee80d4a",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-e3b4108ed2",
-                          "name": "BLV Khô Cay",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Newcastle",
-            "team_b": "Nottingham",
-            "logo_a": "https://apiv3.apifootball.com/badges/3100_newcastle-united.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3089_nottingham-forest.jpg",
-            "time": "02:30",
-            "date": "31/12",
-            "blv": "BLV Khô Cay",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
             "away_score": 2
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103111_ba0b8265_20261231.png?v=ba0b8265",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103108_6e235cb6_20261231.png?v=6e235cb6",
             "width": 1600,
             "height": 1200
           }
@@ -850,6 +700,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103243_2f82c9c7_20261231.png?v=2f82c9c7",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-ca99b30c18",
+          "name": "WS Wanderers vs Macarthur FC | 15:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-ca99b30c18",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-ca99b30c18",
+                  "name": "WS Wanderers vs Macarthur FC",
+                  "streams": [
+                    {
+                      "id": "st-ca99b30c18",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7c41928534",
+                          "name": "BLV Khô Bún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "A-League Men",
+            "team_a": "WS Wanderers",
+            "team_b": "Macarthur FC",
+            "logo_a": "https://apiv3.apifootball.com/badges/1051_western-sydney-wanderers.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/1053_macarthur-fc.jpg",
+            "time": "15:00",
+            "date": "01/01",
+            "blv": "BLV Khô Bún",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103253_e76bbc56_20261231.png?v=e76bbc56",
             "width": 1600,
             "height": 1200
           }
