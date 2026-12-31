@@ -238,81 +238,6 @@
           }
         },
         {
-          "id": "xc-7668636048",
-          "name": "Al Ittihad vs Al Taawon | 00:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-7668636048",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-7668636048",
-                  "name": "Al Ittihad vs Al Taawon",
-                  "streams": [
-                    {
-                      "id": "st-7668636048",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-c8987d572f",
-                          "name": "BLV Khô Cá",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Saudi League",
-            "team_a": "Al Ittihad",
-            "team_b": "Al Taawon",
-            "logo_a": "https://apiv3.apifootball.com/badges/6328_al-ittihad.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/368_al-taawoun.jpg",
-            "time": "00:00",
-            "date": "01/01",
-            "blv": "BLV Khô Cá",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103243_2f82c9c7_20261231.png?v=2f82c9c7",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
           "id": "xc-b4d8b1efbc",
           "name": "Auckland FC vs Adelaide United | 11:00 01/01",
           "type": "single",
@@ -683,6 +608,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103307_bc399964_20261231.png?v=bc399964",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-895ced5e3a",
+          "name": "West Brom vs Stoke | 22:00 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-895ced5e3a",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-895ced5e3a",
+                  "name": "West Brom vs Stoke",
+                  "streams": [
+                    {
+                      "id": "st-895ced5e3a",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Championship",
+            "team_a": "West Brom",
+            "team_b": "Stoke",
+            "logo_a": "https://apiv3.apifootball.com/badges/3423_west-bromwich-albion.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3097_stoke-city.jpg",
+            "time": "22:00",
+            "date": "01/01",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103312_150b0bf9_20261231.png?v=150b0bf9",
             "width": 1600,
             "height": 1200
           }
