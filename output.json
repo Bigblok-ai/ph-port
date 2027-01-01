@@ -13,8 +13,8 @@
       "enable_detail": false,
       "channels": [
         {
-          "id": "xc-f39e9b3bf1",
-          "name": "Abha vs Al Fateh | 19:50 01/01",
+          "id": "xc-07b617c6dc",
+          "name": "Middlesbrough vs Preston | 22:00 01/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -28,15 +28,15 @@
           ],
           "sources": [
             {
-              "id": "src-f39e9b3bf1",
+              "id": "src-07b617c6dc",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-f39e9b3bf1",
-                  "name": "Abha vs Al Fateh",
+                  "id": "ct-07b617c6dc",
+                  "name": "Middlesbrough vs Preston",
                   "streams": [
                     {
-                      "id": "st-f39e9b3bf1",
+                      "id": "st-07b617c6dc",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
@@ -64,25 +64,25 @@
             }
           ],
           "org_metadata": {
-            "league": "Saudi League",
-            "team_a": "Abha",
-            "team_b": "Al Fateh",
-            "logo_a": "https://apiv3.apifootball.com/badges/6332_abha.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/6331_al-fateh.jpg",
-            "time": "19:50",
+            "league": "Championship",
+            "team_a": "Middlesbrough",
+            "team_b": "Preston",
+            "logo_a": "https://apiv3.apifootball.com/badges/3425_middlesbrough.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3424_preston-north-end.jpg",
+            "time": "22:00",
             "date": "01/01",
             "blv": "BLV Tam Mao",
             "is_live": true,
             "cate_type": "football",
             "status": "live",
-            "home_score": 2,
+            "home_score": 0,
             "away_score": 0
           },
           "image": {
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103274_c991f014_20270101.png?v=c991f014",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103307_bc399964_20270101.png?v=bc399964",
             "width": 1600,
             "height": 1200
           }
@@ -233,81 +233,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103312_150b0bf9_20270101.png?v=150b0bf9",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-07b617c6dc",
-          "name": "Middlesbrough vs Preston | 22:00 01/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-07b617c6dc",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-07b617c6dc",
-                  "name": "Middlesbrough vs Preston",
-                  "streams": [
-                    {
-                      "id": "st-07b617c6dc",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Championship",
-            "team_a": "Middlesbrough",
-            "team_b": "Preston",
-            "logo_a": "https://apiv3.apifootball.com/badges/3425_middlesbrough.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3424_preston-north-end.jpg",
-            "time": "22:00",
-            "date": "01/01",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103307_bc399964_20270101.png?v=bc399964",
             "width": 1600,
             "height": 1200
           }
