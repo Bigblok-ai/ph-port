@@ -255,6 +255,81 @@
           }
         },
         {
+          "id": "xc-b1126a8fe6",
+          "name": "Millwall vs Wolves | 19:30 01/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-b1126a8fe6",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-b1126a8fe6",
+                  "name": "Millwall vs Wolves",
+                  "streams": [
+                    {
+                      "id": "st-b1126a8fe6",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-7c41928534",
+                          "name": "BLV Khô Bún",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Championship",
+            "team_a": "Millwall",
+            "team_b": "Wolves",
+            "logo_a": "https://apiv3.apifootball.com/badges/3083_millwall.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3077_wolverhampton-wanderers.jpg",
+            "time": "19:30",
+            "date": "01/01",
+            "blv": "BLV Khô Bún",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103266_27d68ca3_20270101.png?v=27d68ca3",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-f39e9b3bf1",
           "name": "Abha vs Al Fateh | 19:50 01/01",
           "type": "single",
@@ -522,6 +597,23 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
+                        },
+                        {
+                          "id": "lnk-7c41928534",
+                          "name": "BLV Khô Bún",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -538,7 +630,7 @@
             "logo_b": "https://apiv3.apifootball.com/badges/3090_cardiff-city.jpg",
             "time": "22:00",
             "date": "01/01",
-            "blv": "BLV Khô Cay",
+            "blv": "BLV Khô Cay, BLV Khô Bún",
             "is_live": false,
             "cate_type": "football",
             "status": "scheduled",
