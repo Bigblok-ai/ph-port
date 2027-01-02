@@ -814,6 +814,81 @@
           }
         },
         {
+          "id": "xc-05832ae9c1",
+          "name": "Brest vs Marseille | 23:00 02/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-05832ae9c1",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-05832ae9c1",
+                  "name": "Brest vs Marseille",
+                  "streams": [
+                    {
+                      "id": "st-05832ae9c1",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Brest",
+            "team_b": "Marseille",
+            "logo_a": "https://apiv3.apifootball.com/badges/3823_brest.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/83_olympique-marseille.jpg",
+            "time": "23:00",
+            "date": "02/01",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103690_217504fd_20270102.png?v=217504fd",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-817cf94bc8",
           "name": "AS Roma vs Frosinone | 00:00 03/01",
           "type": "single",
@@ -976,6 +1051,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103788_bf482425_20270102.png?v=bf482425",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-4bcdf75a70",
+          "name": "Monza vs AC Milan | 02:45 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4bcdf75a70",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-4bcdf75a70",
+                  "name": "Monza vs AC Milan",
+                  "streams": [
+                    {
+                      "id": "st-4bcdf75a70",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Serie A",
+            "team_a": "Monza",
+            "team_b": "AC Milan",
+            "logo_a": "https://apiv3.apifootball.com/badges/4990_monza.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/159_milan.jpg",
+            "time": "02:45",
+            "date": "03/01",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103805_f5dc06b0_20270102.png?v=f5dc06b0",
             "width": 1600,
             "height": 1200
           }
@@ -1281,6 +1431,81 @@
           }
         },
         {
+          "id": "xc-57b5f475d9",
+          "name": "Villarreal vs Sevilla | 20:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-57b5f475d9",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-57b5f475d9",
+                  "name": "Villarreal vs Sevilla",
+                  "streams": [
+                    {
+                      "id": "st-57b5f475d9",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Villarreal",
+            "team_b": "Sevilla",
+            "logo_a": "https://apiv3.apifootball.com/badges/162_villarreal.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/89_sevilla.jpg",
+            "time": "20:00",
+            "date": "03/01",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103875_d03ede3d_20270102.png?v=d03ede3d",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-ecca0ab869",
           "name": "Udinese vs Atalanta | 21:00 03/01",
           "type": "single",
@@ -1426,6 +1651,81 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103900_5295b229_20270102.png?v=5295b229",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-e484e42f84",
+          "name": "Lille vs Strasbourg | 23:15 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-e484e42f84",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-e484e42f84",
+                  "name": "Lille vs Strasbourg",
+                  "streams": [
+                    {
+                      "id": "st-e484e42f84",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-e3b4108ed2",
+                          "name": "BLV Khô Cay",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_753c90457f/index.m3u8?token=2DSSWeXAxyGpTCzUauOg-F4WPR6MfTkyCr51jCWcnQ0&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Ligue 1",
+            "team_a": "Lille",
+            "team_b": "Strasbourg",
+            "logo_a": "https://apiv3.apifootball.com/badges/160_lille.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3818_strasbourg.jpg",
+            "time": "23:15",
+            "date": "03/01",
+            "blv": "BLV Khô Cay",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103967_3c2cd6ff_20270102.png?v=3c2cd6ff",
             "width": 1600,
             "height": 1200
           }
