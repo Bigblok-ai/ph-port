@@ -7,7 +7,7 @@
   "groups": [
     {
       "id": "cate_football",
-      "name": "⚽ Bóng Đá (6 LIVE)",
+      "name": "⚽ Bóng Đá (5 LIVE)",
       "display": "vertical",
       "grid_number": 2,
       "enable_detail": false,
@@ -99,7 +99,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103596_d4612cd6_20270102.png?v=d4612cd6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103596_d4612cd6_20270103.png?v=d4612cd6",
             "width": 1600,
             "height": 1200
           }
@@ -191,7 +191,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103597_e3f5eb09_20270102.png?v=e3f5eb09",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103597_e3f5eb09_20270103.png?v=e3f5eb09",
             "width": 1600,
             "height": 1200
           }
@@ -266,157 +266,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103598_5a4caceb_20270102.png?v=5a4caceb",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-06420a84bb",
-          "name": "Sunderland vs Hull | 22:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-06420a84bb",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-06420a84bb",
-                  "name": "Sunderland vs Hull",
-                  "streams": [
-                    {
-                      "id": "st-06420a84bb",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-7c41928534",
-                          "name": "BLV Khô Bún",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_fbaad39689/index.m3u8",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Sunderland",
-            "team_b": "Hull",
-            "logo_a": "https://apiv3.apifootball.com/badges/3111_sunderland.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3119_hull-city.jpg",
-            "time": "22:00",
-            "date": "02/01",
-            "blv": "BLV Khô Bún",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 0,
-            "away_score": 1
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103599_effaf514_20270102.png?v=effaf514",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-5b3baead52",
-          "name": "Arsenal vs Ipswich | 22:00 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "● LIVE",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#ff4444"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-5b3baead52",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-5b3baead52",
-                  "name": "Arsenal vs Ipswich",
-                  "streams": [
-                    {
-                      "id": "st-5b3baead52",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-484b46424a",
-                          "name": "BLV Khô Cóc",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_22ba35ebaa/index.m3u8?token=rnGiAKd7Ef-B1Q39PpqAGJSIrNI8dj2Sz-3IRtLMfUs",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Premier League",
-            "team_a": "Arsenal",
-            "team_b": "Ipswich",
-            "logo_a": "https://apiv3.apifootball.com/badges/141_arsenal-fc.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/3121_ipswich-town.jpg",
-            "time": "22:00",
-            "date": "02/01",
-            "blv": "BLV Khô Cóc",
-            "is_live": true,
-            "cate_type": "football",
-            "status": "live",
-            "home_score": 2,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103595_30a4cbd6_20270102.png?v=30a4cbd6",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103598_5a4caceb_20270103.png?v=5a4caceb",
             "width": 1600,
             "height": 1200
           }
@@ -491,7 +341,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103690_217504fd_20270102.png?v=217504fd",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103690_217504fd_20270103.png?v=217504fd",
             "width": 1600,
             "height": 1200
           }
@@ -504,10 +354,10 @@
           "enable_detail": false,
           "labels": [
             {
-              "text": "🕐 Sắp",
+              "text": "● LIVE",
               "position": "top-left",
               "color": "#00000080",
-              "text_color": "#aaaaaa"
+              "text_color": "#ff4444"
             }
           ],
           "sources": [
@@ -573,9 +423,9 @@
             "time": "00:00",
             "date": "03/01",
             "blv": "BLV Khô Mật",
-            "is_live": false,
+            "is_live": true,
             "cate_type": "football",
-            "status": "scheduled",
+            "status": "live",
             "home_score": 0,
             "away_score": 0
           },
@@ -583,7 +433,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103785_eaba1ed9_20270102.png?v=eaba1ed9",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103785_eaba1ed9_20270103.png?v=eaba1ed9",
             "width": 1600,
             "height": 1200
           }
@@ -658,7 +508,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103788_bf482425_20270102.png?v=bf482425",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103788_bf482425_20270103.png?v=bf482425",
             "width": 1600,
             "height": 1200
           }
@@ -733,7 +583,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103791_6f6b9860_20270102.png?v=6f6b9860",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103791_6f6b9860_20270103.png?v=6f6b9860",
             "width": 1600,
             "height": 1200
           }
@@ -808,7 +658,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103805_f5dc06b0_20270102.png?v=f5dc06b0",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103805_f5dc06b0_20270103.png?v=f5dc06b0",
             "width": 1600,
             "height": 1200
           }
@@ -883,7 +733,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103806_e00acf5a_20270102.png?v=e00acf5a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103806_e00acf5a_20270103.png?v=e00acf5a",
             "width": 1600,
             "height": 1200
           }
@@ -958,7 +808,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103810_3dcfabaf_20270102.png?v=3dcfabaf",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103810_3dcfabaf_20270103.png?v=3dcfabaf",
             "width": 1600,
             "height": 1200
           }
@@ -1033,7 +883,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103818_561fad79_20270102.png?v=561fad79",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103818_561fad79_20270103.png?v=561fad79",
             "width": 1600,
             "height": 1200
           }
@@ -1108,7 +958,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103844_8e2bf4c0_20270102.png?v=8e2bf4c0",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103844_8e2bf4c0_20270103.png?v=8e2bf4c0",
             "width": 1600,
             "height": 1200
           }
@@ -1183,7 +1033,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103875_d03ede3d_20270102.png?v=d03ede3d",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103875_d03ede3d_20270103.png?v=d03ede3d",
             "width": 1600,
             "height": 1200
           }
@@ -1275,7 +1125,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103898_5f162c04_20270102.png?v=5f162c04",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103898_5f162c04_20270103.png?v=5f162c04",
             "width": 1600,
             "height": 1200
           }
@@ -1350,7 +1200,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103899_cf0787e1_20270102.png?v=cf0787e1",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103899_cf0787e1_20270103.png?v=cf0787e1",
             "width": 1600,
             "height": 1200
           }
@@ -1425,7 +1275,82 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103900_5295b229_20270102.png?v=5295b229",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103900_5295b229_20270103.png?v=5295b229",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-d089a2ae2d",
+          "name": "Chelsea vs Newcastle | 21:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-d089a2ae2d",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-d089a2ae2d",
+                  "name": "Chelsea vs Newcastle",
+                  "streams": [
+                    {
+                      "id": "st-d089a2ae2d",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Premier League",
+            "team_a": "Chelsea",
+            "team_b": "Newcastle",
+            "logo_a": "https://apiv3.apifootball.com/badges/88_chelsea.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/3100_newcastle-united.jpg",
+            "time": "21:00",
+            "date": "03/01",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103901_f4d18839_20270103.png?v=f4d18839",
             "width": 1600,
             "height": 1200
           }
@@ -1500,7 +1425,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103967_3c2cd6ff_20270102.png?v=3c2cd6ff",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103967_3c2cd6ff_20270103.png?v=3c2cd6ff",
             "width": 1600,
             "height": 1200
           }
