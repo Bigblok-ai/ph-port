@@ -764,6 +764,23 @@
                               "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
                             }
                           ]
+                        },
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": false,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
                         }
                       ]
                     }
@@ -780,7 +797,7 @@
             "logo_b": "https://apiv3.apifootball.com/badges/3085_fulham.jpg",
             "time": "22:00",
             "date": "02/01",
-            "blv": "BLV Khô Cá",
+            "blv": "BLV Khô Cá, BLV Tam Mao",
             "is_live": false,
             "cate_type": "football",
             "status": "scheduled",
@@ -867,81 +884,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103599_effaf514_20270102.png?v=effaf514",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-0c11f3b6b2",
-          "name": "Levante vs Valencia | 22:15 02/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-0c11f3b6b2",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-0c11f3b6b2",
-                  "name": "Levante vs Valencia",
-                  "streams": [
-                    {
-                      "id": "st-0c11f3b6b2",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "La Liga",
-            "team_a": "Levante",
-            "team_b": "Valencia",
-            "logo_a": "https://apiv3.apifootball.com/badges/7259_levante.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/7272_valencia.jpg",
-            "time": "22:15",
-            "date": "02/01",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103683_d3e059a5_20270102.png?v=d3e059a5",
             "width": 1600,
             "height": 1200
           }
@@ -1114,6 +1056,81 @@
           }
         },
         {
+          "id": "xc-61da7766cc",
+          "name": "Espanyol vs Barcelona | 03:00 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-61da7766cc",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-61da7766cc",
+                  "name": "Espanyol vs Barcelona",
+                  "streams": [
+                    {
+                      "id": "st-61da7766cc",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-bf1530e1ae",
+                          "name": "BLV Tam Mao",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "La Liga",
+            "team_a": "Espanyol",
+            "team_b": "Barcelona",
+            "logo_a": "https://apiv3.apifootball.com/badges/7268_espanyol.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/97_barcelona.jpg",
+            "time": "03:00",
+            "date": "03/01",
+            "blv": "BLV Tam Mao",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103806_e00acf5a_20270102.png?v=e00acf5a",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
           "id": "xc-cb9428e418",
           "name": "Monaco vs Nice | 03:00 03/01",
           "type": "single",
@@ -1184,81 +1201,6 @@
             "background_color": "#ffffff",
             "display": "contain",
             "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103810_3dcfabaf_20270102.png?v=3dcfabaf",
-            "width": 1600,
-            "height": 1200
-          }
-        },
-        {
-          "id": "xc-b702022e53",
-          "name": "Sporting CP vs Santa Clara | 03:30 03/01",
-          "type": "single",
-          "display": "thumbnail-only",
-          "enable_detail": false,
-          "labels": [
-            {
-              "text": "🕐 Sắp",
-              "position": "top-left",
-              "color": "#00000080",
-              "text_color": "#aaaaaa"
-            }
-          ],
-          "sources": [
-            {
-              "id": "src-b702022e53",
-              "name": "XoiChe TV",
-              "contents": [
-                {
-                  "id": "ct-b702022e53",
-                  "name": "Sporting CP vs Santa Clara",
-                  "streams": [
-                    {
-                      "id": "st-b702022e53",
-                      "name": "XoiChe TV",
-                      "stream_links": [
-                        {
-                          "id": "lnk-bf1530e1ae",
-                          "name": "BLV Tam Mao",
-                          "type": "hls",
-                          "default": true,
-                          "url": "https://livecdn321.cdnfastter.xyz/live/live_65629930db/index.m3u8?token=daKfQOAqMEgkhrfCGDxiHdGWXsymB2dcncgmNkMoACY&expires=1852800615",
-                          "request_headers": [
-                            {
-                              "key": "Referer",
-                              "value": "https://xoiche.live/"
-                            },
-                            {
-                              "key": "User-Agent",
-                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-                            }
-                          ]
-                        }
-                      ]
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "org_metadata": {
-            "league": "Primeira Liga",
-            "team_a": "Sporting CP",
-            "team_b": "Santa Clara",
-            "logo_a": "https://apiv3.apifootball.com/badges/177_sporting-cp.jpg",
-            "logo_b": "https://apiv3.apifootball.com/badges/5998_santa-clara.jpg",
-            "time": "03:30",
-            "date": "03/01",
-            "blv": "BLV Tam Mao",
-            "is_live": false,
-            "cate_type": "football",
-            "status": "scheduled",
-            "home_score": 0,
-            "away_score": 0
-          },
-          "image": {
-            "padding": 1,
-            "background_color": "#ffffff",
-            "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103814_f89725a3_20270102.png?v=f89725a3",
             "width": 1600,
             "height": 1200
           }
@@ -1414,8 +1356,8 @@
           }
         },
         {
-          "id": "xc-ee747fb8ea",
-          "name": "Viettel vs Ho Chi Minh | 19:15 03/01",
+          "id": "xc-ecca0ab869",
+          "name": "Udinese vs Atalanta | 21:00 03/01",
           "type": "single",
           "display": "thumbnail-only",
           "enable_detail": false,
@@ -1429,15 +1371,15 @@
           ],
           "sources": [
             {
-              "id": "src-ee747fb8ea",
+              "id": "src-ecca0ab869",
               "name": "XoiChe TV",
               "contents": [
                 {
-                  "id": "ct-ee747fb8ea",
-                  "name": "Viettel vs Ho Chi Minh",
+                  "id": "ct-ecca0ab869",
+                  "name": "Udinese vs Atalanta",
                   "streams": [
                     {
-                      "id": "st-ee747fb8ea",
+                      "id": "st-ecca0ab869",
                       "name": "XoiChe TV",
                       "stream_links": [
                         {
@@ -1465,12 +1407,12 @@
             }
           ],
           "org_metadata": {
-            "league": "Cup",
-            "team_a": "Viettel",
-            "team_b": "Ho Chi Minh",
-            "logo_a": "https://xoiche.live/media/teams/logos/the-cong-viettel.png",
-            "logo_b": "https://apiv3.apifootball.com/badges/438_cong-an-h-chi-minh.jpg",
-            "time": "19:15",
+            "league": "Serie A",
+            "team_a": "Udinese",
+            "team_b": "Atalanta",
+            "logo_a": "https://apiv3.apifootball.com/badges/4984_udinese.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/85_atalanta.jpg",
+            "time": "21:00",
             "date": "03/01",
             "blv": "BLV Tam Mao",
             "is_live": false,
@@ -1483,7 +1425,7 @@
             "padding": 1,
             "background_color": "#ffffff",
             "display": "contain",
-            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103858_f8ac6a0a_20270102.png?v=f8ac6a0a",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103899_cf0787e1_20270102.png?v=cf0787e1",
             "width": 1600,
             "height": 1200
           }
