@@ -1170,6 +1170,156 @@
             "width": 1600,
             "height": 1200
           }
+        },
+        {
+          "id": "xc-1774c3cd06",
+          "name": "Manchester City vs Tottenham | 23:30 03/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-1774c3cd06",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-1774c3cd06",
+                  "name": "Manchester City vs Tottenham",
+                  "streams": [
+                    {
+                      "id": "st-1774c3cd06",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Premier League",
+            "team_a": "Manchester City",
+            "team_b": "Tottenham",
+            "logo_a": "https://xoiche.live/media/teams/logos/manchester-city-80.png",
+            "logo_b": "https://apiv3.apifootball.com/badges/164_tottenham-hotspur.jpg",
+            "time": "23:30",
+            "date": "03/01",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/103970_060ba567_20270103.png?v=060ba567",
+            "width": 1600,
+            "height": 1200
+          }
+        },
+        {
+          "id": "xc-4b335e1cbd",
+          "name": "Vitoria Guimaraes vs Rio Ave | 03:30 04/01",
+          "type": "single",
+          "display": "thumbnail-only",
+          "enable_detail": false,
+          "labels": [
+            {
+              "text": "🕐 Sắp",
+              "position": "top-left",
+              "color": "#00000080",
+              "text_color": "#aaaaaa"
+            }
+          ],
+          "sources": [
+            {
+              "id": "src-4b335e1cbd",
+              "name": "XoiChe TV",
+              "contents": [
+                {
+                  "id": "ct-4b335e1cbd",
+                  "name": "Vitoria Guimaraes vs Rio Ave",
+                  "streams": [
+                    {
+                      "id": "st-4b335e1cbd",
+                      "name": "XoiChe TV",
+                      "stream_links": [
+                        {
+                          "id": "lnk-c8987d572f",
+                          "name": "BLV Khô Cá",
+                          "type": "hls",
+                          "default": true,
+                          "url": "https://livecdn321.cdnfastter.xyz/live/live_062e5de010/index.m3u8?token=M6vDly-jvMUtRrO3xVQUwWJozWVPDQ0yVqDBWtZUbgM&expires=1852800615",
+                          "request_headers": [
+                            {
+                              "key": "Referer",
+                              "value": "https://xoiche.live/"
+                            },
+                            {
+                              "key": "User-Agent",
+                              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "org_metadata": {
+            "league": "Primeira Liga",
+            "team_a": "Vitoria Guimaraes",
+            "team_b": "Rio Ave",
+            "logo_a": "https://apiv3.apifootball.com/badges/6005_vitoria-guimaraes.jpg",
+            "logo_b": "https://apiv3.apifootball.com/badges/178_rio-ave.jpg",
+            "time": "03:30",
+            "date": "04/01",
+            "blv": "BLV Khô Cá",
+            "is_live": false,
+            "cate_type": "football",
+            "status": "scheduled",
+            "home_score": 0,
+            "away_score": 0
+          },
+          "image": {
+            "padding": 1,
+            "background_color": "#ffffff",
+            "display": "contain",
+            "url": "https://raw.githubusercontent.com/Bigblok-ai/ph-port/refs/heads/main/thumbs/104080_b2a058bd_20270103.png?v=b2a058bd",
+            "width": 1600,
+            "height": 1200
+          }
         }
       ]
     }
